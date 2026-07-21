@@ -1,0 +1,11 @@
+BookID,BookTitle,author_ID
+1000,Maths,3099
+2000,Science,3098
+3000,English,3097
+4000,Physics,3099
+5000,Chemistry,3099
+6000,Biology,3098
+7000,History,3097
+8000,Geography,3099
+9000,Computer Science,3098
+10000,Artificial Intelligence,3097

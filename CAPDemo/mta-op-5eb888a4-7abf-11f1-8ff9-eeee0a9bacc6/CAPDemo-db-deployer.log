@@ -1,0 +1,644 @@
+#2026 07 08 11:23:37.836#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3357#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:10:03.572826] Updated app with guid c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 ({"lifecycle"=>{"data"=>{"buildpacks"=>["nodejs_buildpack"]}, "type"=>"buildpack"}}) (STDOUT, API)#
+#2026 07 08 11:23:37.836#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3357#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:10:03.669703] Updating process: "web" (STDOUT, API)#
+#2026 07 08 11:23:37.836#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3357#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:10:05.839360] Cell 684caff8-89cd-492b-be01-b3d0835f1763 creating container for instance 0d8d289a-f5d4-4014-8036-441d291af11a (STDOUT, CELL)#
+#2026 07 08 11:23:37.836#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3357#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:10:06.750740] Security group rules were updated (STDOUT, CELL)#
+#2026 07 08 11:23:37.836#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3357#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:10:06.857881] Cell 684caff8-89cd-492b-be01-b3d0835f1763 successfully created container for instance 0d8d289a-f5d4-4014-8036-441d291af11a (STDOUT, CELL)#
+#2026 07 08 11:23:37.836#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3357#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:10:14.661769] Invoking pre-start scripts. (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:23:37.836#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3357#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:10:14.863509] Invoking start command. (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:23:37.836#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3357#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:10:15.312686] > start (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:23:37.836#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3357#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:10:15.312720] > node node_modules/@sap/hdi-deploy/deploy.js --use-hdb --parameter com.sap.hana.di.table/try_fast_table_migration=true (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:23:37.836#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3357#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:10:15.471306] VCAP_SERVICES: (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:23:37.836#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3357#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:10:15.471906] { (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:23:37.836#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3357#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:10:15.471922] "hana": [ (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:23:37.836#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3357#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:10:15.471925] { (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:23:37.836#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3357#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:10:15.471930] "name": "CAPDemo-hdi", (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:23:37.836#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3357#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:10:15.471933] "label": "hana", (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:23:37.836#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3357#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:10:15.471935] "plan": "hdi-shared", (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:23:37.836#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3357#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:10:15.471937] "credentials": { (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:23:37.836#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3357#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:10:15.471939] "schema": "CAPDEMO_1", (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:23:37.836#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3357#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:10:15.471942] "database_id": "77709192-b603-43ae-bdf3-75e641dd3c72", (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:23:37.836#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3357#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:10:15.471944] "user": "CAPDEMO_1_8YLFTKG3Y6FELKUWFS4JMVK6H_RT", (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:23:37.836#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3357#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:10:15.471946] "hdi_user": "CAPDEMO_1_8YLFTKG3Y6FELKUWFS4JMVK6H_DT" (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:23:37.836#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3357#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:10:15.471948] }, (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:23:37.836#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3357#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:10:15.471951] "tags": [ (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:23:37.836#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3357#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:10:15.471959] "hana", (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:23:37.836#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3357#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:10:15.471960] "database", (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:23:37.836#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3357#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:10:15.471963] "relational" (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:23:37.836#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3357#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:10:15.471965] ] (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:23:37.836#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3357#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:10:15.471966] } (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:23:37.836#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3357#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:10:15.471968] ] (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:23:37.836#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3357#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:10:15.471970] } (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:23:37.836#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3357#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:10:15.909789] @sap/hdi-deploy, version 5.7.0 (mode default), server version 4.00.000.00.1782206579 (4.0.0.0), cloud version 2026.14.8, node version 24.15.0, HDI version 1016, container API version 1007 (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:23:37.836#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3357#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:10:15.909871] Deployment started at 2026-07-08 11:10:15 (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:23:37.836#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3357#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:10:15.910150] Using hdb@2.29.5 for connection (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:23:37.836#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3357#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:10:15.928638] No ignore file at /home/vcap/app/.hdiignore. (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:23:37.836#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3357#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:10:15.928978] Collecting files... (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:23:37.836#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3357#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:10:15.933356] Collecting files... ok (0s 4ms) (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:23:37.836#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3357#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:10:15.933375] 3 directories collected (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:23:37.836#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3357#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:10:15.933559] 44 files collected (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:23:37.836#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3357#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:10:15.933628] 0 reusable modules collected (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:23:37.836#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3357#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:10:15.933671] Target service: CAPDemo-hdi (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:23:37.836#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3357#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:10:16.094987] Previous build with request ID 112 finished at 2026-07-08T11:08:29.158 with status Rolled back and message: Starting make in the container "CAPDEMO_1" with 0 files to deploy, 0 files to undeploy... ok. (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:23:37.836#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3357#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:10:16.095078] Processing revoke files... (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:23:37.836#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3357#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:10:16.095229] Processing revoke files... ok (0s 0ms) (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:23:37.836#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3357#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:10:16.095522] Processing grants files... (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:23:37.836#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3357#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:10:16.095557] Processing grants files... ok (0s 0ms) (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:23:37.836#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3357#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:10:16.098083] Preprocessing files... (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:23:37.836#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3357#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:10:16.098615] Preprocessing files... ok (0s 0ms) (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:23:37.836#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3357#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:10:16.098795] Connecting to the container "CAPDEMO_1"... (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:23:37.836#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3357#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:10:16.231897] Connecting to the container "CAPDEMO_1"... ok (0s 133ms) (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:23:37.836#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3357#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:10:16.232222] Locking the container "CAPDEMO_1"... (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:23:37.836#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3357#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:10:16.431887] Locking the container "CAPDEMO_1"... ok (0s 200ms) (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:23:37.836#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3357#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:10:16.431914] Synchronizing files with the container "CAPDEMO_1"... (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:23:37.836#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3357#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:10:16.639918] Deleting files... (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:23:37.836#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3357#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:10:16.775976] Deleting files... ok (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:23:37.836#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3357#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:10:16.776005] Writing files... (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:23:37.836#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3357#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:10:16.776097] Writing 3 items (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:23:37.836#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3357#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:10:16.927049] Writing files... ok (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:23:37.836#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3357#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:10:16.927450] Synchronizing files with the container "CAPDEMO_1"... ok (0s 496ms) (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:23:37.836#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3357#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:10:16.927743] added files: [] (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:23:37.836#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3357#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:10:16.927757] modified files: [] (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:23:37.836#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3357#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:10:16.927774] deleted files: [] (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:23:37.836#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3357#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:10:16.927857] 0 modified or added files are scheduled for deploy based on delta detection (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:23:37.836#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3357#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:10:16.928102] 0 deleted files are scheduled for undeploy based on delta detection (filtered by undeploy allowlist) (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:23:37.836#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3357#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:10:16.928171] 0 files are scheduled for deploy based on explicit specification (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:23:37.836#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3357#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:10:16.928191] 0 files are scheduled for undeploy based on explicit specification (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:23:37.836#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3357#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:10:16.928205] Deploying to the container "CAPDEMO_1"... (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:23:37.836#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3357#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:10:17.177139] Starting make in the container "CAPDEMO_1" with 0 files to deploy, 0 files to undeploy... (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:23:37.836#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3357#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:10:17.177169] Disabling table replication for the container schema "CAPDEMO_1"... (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:23:37.836#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3357#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:10:17.177385] Disabling table replication for the container schema "CAPDEMO_1"... ok (0s 9ms) (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:23:37.836#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3357#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:10:17.177406] Migrating libraries... (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:23:37.836#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3357#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:10:17.178144] Migrating libraries... ok (0s 8ms) (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:23:37.836#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3357#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:10:17.178530] Making... (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:23:37.836#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3357#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:10:17.178688] Preparing... (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:23:37.836#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3357#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:10:17.178823] Preparing... ok (0s 0ms) (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:23:37.836#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3357#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:10:17.178918] Preparing the make transaction... (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:23:37.836#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3357#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:10:17.179383] Preparing the make transaction... ok (0s 9ms) (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:23:37.836#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3357#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:10:17.179517] Calculating dependencies... (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:23:37.836#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3357#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:10:17.179579] Expanding... (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:23:37.836#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3357#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:10:17.179619] Expanding... ok (0s 5ms) (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:23:37.836#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3357#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:10:17.179651] Precompiling... (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:23:37.836#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3357#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:10:17.179680] Precompiling... ok (0s 0ms) (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:23:37.836#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3357#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:10:17.179712] Merging... (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:23:37.836#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3357#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:10:17.179746] Merging... ok (0s 0ms) (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:23:37.836#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3357#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:10:17.179805] Calculating dependencies... ok (0s 5ms) (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:23:37.836#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3357#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:10:17.179839] No make necessary (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:23:37.836#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3357#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:10:17.179877] Making... ok (0s 41ms) (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:23:37.836#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3357#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:10:17.179912] Enabling table replication for the container schema "CAPDEMO_1"... (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:23:37.836#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3357#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:10:17.179948] Enabling table replication for the container schema "CAPDEMO_1"... ok (0s 9ms) (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:23:37.836#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3357#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:10:17.179982] Starting make in the container "CAPDEMO_1" with 0 files to deploy, 0 files to undeploy... ok (0s 72ms) (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:23:37.836#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3357#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:10:17.180321] Deploying to the container "CAPDEMO_1"... ok (0s 252ms) (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:23:37.836#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3357#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:10:17.180682] No default-access-role handling needed; global role "CAPDEMO_1::access_role" will not be adapted (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:23:37.836#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3357#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:10:17.180820] Unlocking the container "CAPDEMO_1"... (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:23:37.836#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3357#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:10:17.181728] Unlocking the container "CAPDEMO_1"... ok (0s 1ms) (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:23:37.836#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3357#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:10:17.181892] Deployment to container CAPDEMO_1 done [Deployment ID: none]. (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:23:37.836#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3357#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:10:17.182543] Deployment ended at 2026-07-08 11:10:17 (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:23:37.836#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3357#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:10:17.182867] (1s 826ms) (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:23:37.836#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3357#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:10:17.197659] npm notice (STDERR, APP/TASK/deploy)#
+#2026 07 08 11:23:37.836#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3357#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:10:17.197694] npm notice New minor version of npm available! 11.12.1 -> 11.18.0 (STDERR, APP/TASK/deploy)#
+#2026 07 08 11:23:37.836#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3357#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:10:17.197697] npm notice Changelog: https://github.com/npm/cli/releases/tag/v11.18.0 (STDERR, APP/TASK/deploy)#
+#2026 07 08 11:23:37.836#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3357#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:10:17.197704] npm notice To update run: npm install -g npm@11.18.0 (STDERR, APP/TASK/deploy)#
+#2026 07 08 11:23:37.836#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3357#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:10:17.197709] npm notice (STDERR, APP/TASK/deploy)#
+#2026 07 08 11:23:37.836#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3357#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:10:17.265050] Exit status 0 (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:23:37.836#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3357#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:10:18.087058] Cell 684caff8-89cd-492b-be01-b3d0835f1763 stopping instance 0d8d289a-f5d4-4014-8036-441d291af11a (STDOUT, CELL)#
+#2026 07 08 11:23:37.836#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3357#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:10:18.087098] Cell 684caff8-89cd-492b-be01-b3d0835f1763 destroying container for instance 0d8d289a-f5d4-4014-8036-441d291af11a (STDOUT, CELL)#
+#2026 07 08 11:23:37.836#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3357#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:10:20.690111] Cell 684caff8-89cd-492b-be01-b3d0835f1763 successfully destroyed container for instance 0d8d289a-f5d4-4014-8036-441d291af11a (STDOUT, CELL)#
+#2026 07 08 11:23:37.836#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3357#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:23:08.258069] Updated app with guid c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 ({"lifecycle"=>{"data"=>{"buildpacks"=>["nodejs_buildpack"]}, "type"=>"buildpack"}}) (STDOUT, API)#
+#2026 07 08 11:23:37.836#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3357#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:23:08.338651] Updating process: "web" (STDOUT, API)#
+#2026 07 08 11:23:37.836#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3357#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:23:17.850222] Uploading app package for app with guid c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 (STDOUT, API)#
+#2026 07 08 11:23:37.836#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3357#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:23:18.116165] Updated app with guid c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 ({"environment_variables"=>"[PRIVATE DATA HIDDEN]"}) (STDOUT, API)#
+#2026 07 08 11:23:37.836#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3357#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:23:27.951716] Creating build for app with guid c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 (STDOUT, API)#
+#2026 07 08 11:23:37.836#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3357#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:23:28.388954] Downloading nodejs_buildpack... (STDOUT, STG)#
+#2026 07 08 11:23:37.836#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3357#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:23:28.463984] Downloaded nodejs_buildpack (STDOUT, STG)#
+#2026 07 08 11:23:37.836#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3357#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:23:28.464093] Cell c839c7b1-088e-41af-b9b7-66256aacd457 creating container for instance cea572a8-cae3-4dc7-a85c-5c7a530c8a50 (STDOUT, STG)#
+#2026 07 08 11:23:37.836#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3357#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:23:29.572150] Security group rules were updated (STDOUT, STG)#
+#2026 07 08 11:23:37.836#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3357#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:23:29.741598] Cell c839c7b1-088e-41af-b9b7-66256aacd457 successfully created container for instance cea572a8-cae3-4dc7-a85c-5c7a530c8a50 (STDOUT, STG)#
+#2026 07 08 11:23:37.836#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3357#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:23:30.141297] Downloading app package... (STDOUT, STG)#
+#2026 07 08 11:23:37.836#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3357#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:23:30.141400] Downloading build artifacts cache... (STDOUT, STG)#
+#2026 07 08 11:23:37.836#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3357#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:23:30.248059] Downloaded build artifacts cache (216B) (STDOUT, STG)#
+#2026 07 08 11:23:37.836#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3357#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:23:30.533685] Downloaded app package (2.3M) (STDOUT, STG)#
+#2026 07 08 11:23:37.836#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3357#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:23:30.700264] -----> Nodejs Buildpack version 1.9.2 (STDOUT, STG)#
+#2026 07 08 11:23:37.836#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3357#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:23:30.899576] -----> Bootstrapping python (STDOUT, STG)#
+#2026 07 08 11:23:37.837#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3357#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:23:30.899650] -----> Installing python 3.13.13 (STDOUT, STG)#
+#2026 07 08 11:23:37.837#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3357#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:23:30.899941] Copy [/tmp/buildpacks/17bd89c67d092631/dependencies/268a5e3743d51a14b86ea9da64439307/python_3.13.13_linux_x64_cflinuxfs4_8311abbf.tgz] (STDOUT, STG)#
+#2026 07 08 11:23:37.837#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3357#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:23:37.259073] -----> Installing binaries (STDOUT, STG)#
+#2026 07 08 11:23:37.837#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3357#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:23:37.259254] engines.node (package.json): >=18 (STDOUT, STG)#
+#2026 07 08 11:23:37.837#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3357#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:23:37.259273] engines.npm (package.json): unspecified (use default) (STDOUT, STG)#
+#2026 07 08 11:23:37.837#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3357#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:23:37.259322] [31;1m**WARNING**[0m Dangerous semver range (>) in engines.node. See: http://docs.cloudfoundry.org/buildpacks/node/node-tips.html (STDOUT, STG)#
+#2026 07 08 11:23:37.837#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3357#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:23:37.259524] -----> Installing node 24.15.0 (STDOUT, STG)#
+#2026 07 08 11:23:37.837#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3357#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:23:37.259833] Copy [/tmp/buildpacks/17bd89c67d092631/dependencies/6441e97e6386f47ec4c16cfdf8db0a17/node_24.15.0_linux_x64_cflinuxfs4_1a62d98b.tgz] (STDOUT, STG)#
+#2026 07 08 11:23:47.921#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-2213#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:23:40.238734] Using default npm version: 11.12.1 (STDOUT, STG)#
+#2026 07 08 11:23:47.921#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-2213#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:23:40.238776] -----> Installing yarn 1.22.22 (STDOUT, STG)#
+#2026 07 08 11:23:47.921#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-2213#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:23:40.238782] Copy [/tmp/buildpacks/17bd89c67d092631/dependencies/e4fe26756e9984a665478d350474fa2e/yarn_1.22.22_linux_noarch_any-stack_b6132b86.tgz] (STDOUT, STG)#
+#2026 07 08 11:23:47.921#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-2213#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:23:40.697575] Installed yarn 1.22.22 (STDOUT, STG)#
+#2026 07 08 11:23:47.921#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-2213#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:23:40.697600] -----> Creating runtime environment (STDOUT, STG)#
+#2026 07 08 11:23:47.921#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-2213#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:23:40.699901] NODE_ENV=production (STDOUT, STG)#
+#2026 07 08 11:23:47.921#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-2213#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:23:40.699941] NODE_HOME=/tmp/contents418812635/deps/0/node (STDOUT, STG)#
+#2026 07 08 11:23:47.921#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-2213#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:23:40.699945] NODE_MODULES_CACHE=true (STDOUT, STG)#
+#2026 07 08 11:23:47.921#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-2213#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:23:40.699948] NODE_VERBOSE=false (STDOUT, STG)#
+#2026 07 08 11:23:47.921#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-2213#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:23:40.699951] NPM_CONFIG_LOGLEVEL=error (STDOUT, STG)#
+#2026 07 08 11:23:47.921#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-2213#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:23:40.699954] NPM_CONFIG_PRODUCTION=true (STDOUT, STG)#
+#2026 07 08 11:23:47.921#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-2213#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:23:40.699958] -----> Building dependencies (STDOUT, STG)#
+#2026 07 08 11:23:47.921#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-2213#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:23:40.699971] Prebuild detected (node_modules already exists) (STDOUT, STG)#
+#2026 07 08 11:23:47.921#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-2213#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:23:40.699988] Rebuilding any native modules (STDOUT, STG)#
+#2026 07 08 11:23:47.921#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-2213#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:23:41.510978] rebuilt dependencies successfully (STDOUT, STG)#
+#2026 07 08 11:23:47.921#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-2213#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:23:41.589550] Installing any new modules (package.json + package-lock.json) (STDOUT, STG)#
+#2026 07 08 11:23:47.921#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-2213#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:23:42.161495] up to date in 470ms (STDOUT, STG)#
+#2026 07 08 11:23:47.921#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-2213#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:23:42.161714] 4 packages are looking for funding (STDOUT, STG)#
+#2026 07 08 11:23:47.921#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-2213#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:23:42.161753] run `npm fund` for details (STDOUT, STG)#
+#2026 07 08 11:23:47.921#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-2213#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:23:42.920407] Contrast Security no credentials found. Will not write environment files. (STDOUT, STG)#
+#2026 07 08 11:23:57.984#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-2224#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:23:53.193502] Exit status 0 (STDOUT, STG)#
+#2026 07 08 11:23:57.984#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-2224#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:23:53.193558] Uploading droplet, build artifacts cache... (STDOUT, STG)#
+#2026 07 08 11:23:57.984#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-2224#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:23:53.193609] Uploading droplet... (STDOUT, STG)#
+#2026 07 08 11:23:57.984#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-2224#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:23:53.193924] Uploading build artifacts cache... (STDOUT, STG)#
+#2026 07 08 11:23:57.984#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-2224#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:23:53.224732] Uploaded build artifacts cache (222B) (STDOUT, STG)#
+#2026 07 08 11:23:57.984#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-2224#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:23:53.941580] Creating droplet for app with guid c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 (STDOUT, API)#
+#2026 07 08 11:24:08.177#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3388#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:24:00.028011] Uploaded droplet (58.6M) (STDOUT, STG)#
+#2026 07 08 11:24:08.177#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3388#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:24:00.057119] Uploading complete (STDOUT, STG)#
+#2026 07 08 11:24:08.177#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3388#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:24:00.729993] Cell c839c7b1-088e-41af-b9b7-66256aacd457 stopping instance cea572a8-cae3-4dc7-a85c-5c7a530c8a50 (STDOUT, STG)#
+#2026 07 08 11:24:08.177#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3388#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:24:00.730024] Cell c839c7b1-088e-41af-b9b7-66256aacd457 destroying container for instance cea572a8-cae3-4dc7-a85c-5c7a530c8a50 (STDOUT, STG)#
+#2026 07 08 11:24:08.177#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3388#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:24:00.785360] Staging complete for build cea572a8-cae3-4dc7-a85c-5c7a530c8a50 (STDOUT, API)#
+#2026 07 08 11:24:08.177#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3388#
+[PollStageAppStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:24:04.183478] Cell c839c7b1-088e-41af-b9b7-66256aacd457 successfully destroyed container for instance cea572a8-cae3-4dc7-a85c-5c7a530c8a50 (STDOUT, STG)#
+#2026 07 08 11:24:18.276#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-313#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:10:20.690111] Cell 684caff8-89cd-492b-be01-b3d0835f1763 successfully destroyed container for instance 0d8d289a-f5d4-4014-8036-441d291af11a (STDOUT, CELL)#
+#2026 07 08 11:24:18.276#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-313#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:23:08.258069] Updated app with guid c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 ({"lifecycle"=>{"data"=>{"buildpacks"=>["nodejs_buildpack"]}, "type"=>"buildpack"}}) (STDOUT, API)#
+#2026 07 08 11:24:18.276#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-313#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:23:08.338651] Updating process: "web" (STDOUT, API)#
+#2026 07 08 11:24:18.276#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-313#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:23:17.850222] Uploading app package for app with guid c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 (STDOUT, API)#
+#2026 07 08 11:24:18.276#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-313#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:23:18.116165] Updated app with guid c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 ({"environment_variables"=>"[PRIVATE DATA HIDDEN]"}) (STDOUT, API)#
+#2026 07 08 11:24:18.276#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-313#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:23:27.951716] Creating build for app with guid c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 (STDOUT, API)#
+#2026 07 08 11:24:18.276#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-313#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:23:28.388954] Downloading nodejs_buildpack... (STDOUT, STG)#
+#2026 07 08 11:24:18.276#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-313#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:23:28.463984] Downloaded nodejs_buildpack (STDOUT, STG)#
+#2026 07 08 11:24:18.276#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-313#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:23:28.464093] Cell c839c7b1-088e-41af-b9b7-66256aacd457 creating container for instance cea572a8-cae3-4dc7-a85c-5c7a530c8a50 (STDOUT, STG)#
+#2026 07 08 11:24:18.276#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-313#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:23:29.572150] Security group rules were updated (STDOUT, STG)#
+#2026 07 08 11:24:18.276#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-313#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:23:29.741598] Cell c839c7b1-088e-41af-b9b7-66256aacd457 successfully created container for instance cea572a8-cae3-4dc7-a85c-5c7a530c8a50 (STDOUT, STG)#
+#2026 07 08 11:24:18.276#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-313#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:23:30.141297] Downloading app package... (STDOUT, STG)#
+#2026 07 08 11:24:18.276#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-313#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:23:30.141400] Downloading build artifacts cache... (STDOUT, STG)#
+#2026 07 08 11:24:18.276#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-313#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:23:30.248059] Downloaded build artifacts cache (216B) (STDOUT, STG)#
+#2026 07 08 11:24:18.276#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-313#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:23:30.533685] Downloaded app package (2.3M) (STDOUT, STG)#
+#2026 07 08 11:24:18.276#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-313#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:23:30.700264] -----> Nodejs Buildpack version 1.9.2 (STDOUT, STG)#
+#2026 07 08 11:24:18.276#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-313#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:23:30.899576] -----> Bootstrapping python (STDOUT, STG)#
+#2026 07 08 11:24:18.276#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-313#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:23:30.899650] -----> Installing python 3.13.13 (STDOUT, STG)#
+#2026 07 08 11:24:18.276#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-313#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:23:30.899941] Copy [/tmp/buildpacks/17bd89c67d092631/dependencies/268a5e3743d51a14b86ea9da64439307/python_3.13.13_linux_x64_cflinuxfs4_8311abbf.tgz] (STDOUT, STG)#
+#2026 07 08 11:24:18.276#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-313#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:23:37.259073] -----> Installing binaries (STDOUT, STG)#
+#2026 07 08 11:24:18.276#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-313#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:23:37.259254] engines.node (package.json): >=18 (STDOUT, STG)#
+#2026 07 08 11:24:18.276#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-313#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:23:37.259273] engines.npm (package.json): unspecified (use default) (STDOUT, STG)#
+#2026 07 08 11:24:18.276#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-313#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:23:37.259322] [31;1m**WARNING**[0m Dangerous semver range (>) in engines.node. See: http://docs.cloudfoundry.org/buildpacks/node/node-tips.html (STDOUT, STG)#
+#2026 07 08 11:24:18.276#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-313#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:23:37.259524] -----> Installing node 24.15.0 (STDOUT, STG)#
+#2026 07 08 11:24:18.276#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-313#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:23:37.259833] Copy [/tmp/buildpacks/17bd89c67d092631/dependencies/6441e97e6386f47ec4c16cfdf8db0a17/node_24.15.0_linux_x64_cflinuxfs4_1a62d98b.tgz] (STDOUT, STG)#
+#2026 07 08 11:24:18.276#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-313#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:23:40.238734] Using default npm version: 11.12.1 (STDOUT, STG)#
+#2026 07 08 11:24:18.276#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-313#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:23:40.238776] -----> Installing yarn 1.22.22 (STDOUT, STG)#
+#2026 07 08 11:24:18.276#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-313#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:23:40.238782] Copy [/tmp/buildpacks/17bd89c67d092631/dependencies/e4fe26756e9984a665478d350474fa2e/yarn_1.22.22_linux_noarch_any-stack_b6132b86.tgz] (STDOUT, STG)#
+#2026 07 08 11:24:18.276#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-313#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:23:40.697575] Installed yarn 1.22.22 (STDOUT, STG)#
+#2026 07 08 11:24:18.276#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-313#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:23:40.697600] -----> Creating runtime environment (STDOUT, STG)#
+#2026 07 08 11:24:18.276#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-313#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:23:40.699901] NODE_ENV=production (STDOUT, STG)#
+#2026 07 08 11:24:18.276#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-313#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:23:40.699941] NODE_HOME=/tmp/contents418812635/deps/0/node (STDOUT, STG)#
+#2026 07 08 11:24:18.276#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-313#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:23:40.699945] NODE_MODULES_CACHE=true (STDOUT, STG)#
+#2026 07 08 11:24:18.276#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-313#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:23:40.699948] NODE_VERBOSE=false (STDOUT, STG)#
+#2026 07 08 11:24:18.276#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-313#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:23:40.699951] NPM_CONFIG_LOGLEVEL=error (STDOUT, STG)#
+#2026 07 08 11:24:18.276#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-313#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:23:40.699954] NPM_CONFIG_PRODUCTION=true (STDOUT, STG)#
+#2026 07 08 11:24:18.276#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-313#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:23:40.699958] -----> Building dependencies (STDOUT, STG)#
+#2026 07 08 11:24:18.276#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-313#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:23:40.699971] Prebuild detected (node_modules already exists) (STDOUT, STG)#
+#2026 07 08 11:24:18.276#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-313#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:23:40.699988] Rebuilding any native modules (STDOUT, STG)#
+#2026 07 08 11:24:18.276#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-313#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:23:41.510978] rebuilt dependencies successfully (STDOUT, STG)#
+#2026 07 08 11:24:18.276#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-313#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:23:41.589550] Installing any new modules (package.json + package-lock.json) (STDOUT, STG)#
+#2026 07 08 11:24:18.276#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-313#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:23:42.161495] up to date in 470ms (STDOUT, STG)#
+#2026 07 08 11:24:18.276#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-313#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:23:42.161714] 4 packages are looking for funding (STDOUT, STG)#
+#2026 07 08 11:24:18.276#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-313#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:23:42.161753] run `npm fund` for details (STDOUT, STG)#
+#2026 07 08 11:24:18.276#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-313#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:23:42.920407] Contrast Security no credentials found. Will not write environment files. (STDOUT, STG)#
+#2026 07 08 11:24:18.276#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-313#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:23:53.193502] Exit status 0 (STDOUT, STG)#
+#2026 07 08 11:24:18.276#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-313#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:23:53.193558] Uploading droplet, build artifacts cache... (STDOUT, STG)#
+#2026 07 08 11:24:18.276#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-313#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:23:53.193609] Uploading droplet... (STDOUT, STG)#
+#2026 07 08 11:24:18.276#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-313#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:23:53.193924] Uploading build artifacts cache... (STDOUT, STG)#
+#2026 07 08 11:24:18.276#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-313#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:23:53.224732] Uploaded build artifacts cache (222B) (STDOUT, STG)#
+#2026 07 08 11:24:18.276#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-313#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:23:53.941580] Creating droplet for app with guid c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 (STDOUT, API)#
+#2026 07 08 11:24:18.276#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-313#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:24:00.028011] Uploaded droplet (58.6M) (STDOUT, STG)#
+#2026 07 08 11:24:18.276#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-313#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:24:00.057119] Uploading complete (STDOUT, STG)#
+#2026 07 08 11:24:18.276#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-313#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:24:00.729993] Cell c839c7b1-088e-41af-b9b7-66256aacd457 stopping instance cea572a8-cae3-4dc7-a85c-5c7a530c8a50 (STDOUT, STG)#
+#2026 07 08 11:24:18.276#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-313#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:24:00.730024] Cell c839c7b1-088e-41af-b9b7-66256aacd457 destroying container for instance cea572a8-cae3-4dc7-a85c-5c7a530c8a50 (STDOUT, STG)#
+#2026 07 08 11:24:18.276#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-313#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:24:00.785360] Staging complete for build cea572a8-cae3-4dc7-a85c-5c7a530c8a50 (STDOUT, API)#
+#2026 07 08 11:24:18.276#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-313#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:24:04.183478] Cell c839c7b1-088e-41af-b9b7-66256aacd457 successfully destroyed container for instance cea572a8-cae3-4dc7-a85c-5c7a530c8a50 (STDOUT, STG)#
+#2026 07 08 11:24:18.276#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-313#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:24:08.283029] Updated app with guid c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 ({:droplet_guid=>"73fbd504-b997-443a-adcb-30586a383f58"}) (STDOUT, API)#
+#2026 07 08 11:24:18.276#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-313#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:24:09.070176] Cell c839c7b1-088e-41af-b9b7-66256aacd457 creating container for instance d6b59f08-6725-4862-b3ea-7ed24a5c86f2 (STDOUT, CELL)#
+#2026 07 08 11:24:18.276#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-313#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:24:10.170916] Security group rules were updated (STDOUT, CELL)#
+#2026 07 08 11:24:18.276#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-313#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:24:10.281094] Cell c839c7b1-088e-41af-b9b7-66256aacd457 successfully created container for instance d6b59f08-6725-4862-b3ea-7ed24a5c86f2 (STDOUT, CELL)#
+#2026 07 08 11:24:18.276#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-313#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:24:16.207344] Invoking pre-start scripts. (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:24:18.276#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-313#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:24:16.528985] Invoking start command. (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:24:18.276#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-313#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:24:17.234162] > start (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:24:18.276#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-313#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:24:17.234176] > node node_modules/@sap/hdi-deploy/deploy.js --use-hdb --parameter com.sap.hana.di.table/try_fast_table_migration=true (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:24:18.276#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-313#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:24:17.441415] VCAP_SERVICES: (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:24:18.276#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-313#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:24:17.442252] { (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:24:18.276#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-313#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:24:17.442271] "hana": [ (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:24:18.276#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-313#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:24:17.442275] { (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:24:18.276#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-313#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:24:17.442283] "name": "CAPDemo-hdi", (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:24:18.276#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-313#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:24:17.442286] "label": "hana", (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:24:18.276#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-313#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:24:17.442290] "plan": "hdi-shared", (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:24:18.276#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-313#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:24:17.442292] "credentials": { (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:24:18.276#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-313#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:24:17.442295] "schema": "CAPDEMO_1", (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:24:18.276#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-313#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:24:17.442303] "database_id": "77709192-b603-43ae-bdf3-75e641dd3c72", (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:24:18.276#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-313#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:24:17.442306] "user": "CAPDEMO_1_8YLFTKG3Y6FELKUWFS4JMVK6H_RT", (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:24:18.276#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-313#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:24:17.442308] "hdi_user": "CAPDEMO_1_8YLFTKG3Y6FELKUWFS4JMVK6H_DT" (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:24:18.276#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-313#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:24:17.442311] }, (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:24:18.276#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-313#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:24:17.442313] "tags": [ (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:24:18.276#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-313#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:24:17.442316] "hana", (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:24:18.276#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-313#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:24:17.442318] "database", (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:24:18.276#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-313#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:24:17.442321] "relational" (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:24:18.276#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-313#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:24:17.442330] ] (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:24:18.276#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-313#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:24:17.442333] } (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:24:18.276#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-313#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:24:17.442335] ] (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:24:18.276#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-313#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:24:17.442338] } (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:24:28.371#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3403#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:24:18.011263] @sap/hdi-deploy, version 5.7.0 (mode default), server version 4.00.000.00.1782206579 (4.0.0.0), cloud version 2026.14.8, node version 24.15.0, HDI version 1016, container API version 1007 (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:24:28.371#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3403#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:24:18.012688] Deployment started at 2026-07-08 11:24:18 (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:24:28.371#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3403#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:24:18.013117] Using hdb@2.29.5 for connection (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:24:28.371#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3403#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:24:18.040871] No ignore file at /home/vcap/app/.hdiignore. (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:24:28.371#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3403#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:24:18.041201] Collecting files... (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:24:28.371#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3403#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:24:18.047352] Collecting files... ok (0s 5ms) (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:24:28.371#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3403#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:24:18.048537] 3 directories collected (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:24:28.371#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3403#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:24:18.049078] 44 files collected (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:24:28.371#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3403#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:24:18.049112] 0 reusable modules collected (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:24:28.371#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3403#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:24:18.049116] Target service: CAPDemo-hdi (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:24:28.371#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3403#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:24:18.267476] Previous build with request ID 117 finished at 2026-07-08T11:10:17.149 with status Rolled back and message: Starting make in the container "CAPDEMO_1" with 0 files to deploy, 0 files to undeploy... ok. (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:24:28.371#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3403#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:24:18.267582] Processing revoke files... (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:24:28.371#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3403#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:24:18.267832] Processing revoke files... ok (0s 0ms) (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:24:28.371#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3403#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:24:18.267890] Processing grants files... (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:24:28.371#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3403#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:24:18.268045] Processing grants files... ok (0s 0ms) (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:24:28.371#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3403#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:24:18.273002] Preprocessing files... (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:24:28.371#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3403#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:24:18.273044] Preprocessing files... ok (0s 0ms) (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:24:28.371#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3403#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:24:18.273050] Connecting to the container "CAPDEMO_1"... (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:24:28.371#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3403#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:24:18.374515] Connecting to the container "CAPDEMO_1"... ok (0s 101ms) (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:24:28.371#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3403#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:24:18.374547] Locking the container "CAPDEMO_1"... (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:24:28.371#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3403#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:24:18.520067] Locking the container "CAPDEMO_1"... ok (0s 145ms) (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:24:28.371#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3403#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:24:18.520107] Synchronizing files with the container "CAPDEMO_1"... (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:24:28.371#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3403#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:24:18.796503] Deleting files... (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:24:28.371#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3403#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:24:18.956085] Deleting files... ok (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:24:28.371#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3403#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:24:18.956257] Writing files... (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:24:28.371#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3403#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:24:18.957591] Writing 3 items (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:24:28.371#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3403#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:24:19.129721] Writing files... ok (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:24:28.371#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3403#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:24:19.129764] Synchronizing files with the container "CAPDEMO_1"... ok (0s 610ms) (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:24:28.371#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3403#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:24:19.130177] added files: [] (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:24:28.371#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3403#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:24:19.130191] modified files: [] (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:24:28.371#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3403#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:24:19.130194] deleted files: [] (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:24:28.371#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3403#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:24:19.130202] 0 modified or added files are scheduled for deploy based on delta detection (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:24:28.371#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3403#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:24:19.130769] 0 deleted files are scheduled for undeploy based on delta detection (filtered by undeploy allowlist) (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:24:28.371#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3403#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:24:19.130897] 0 files are scheduled for deploy based on explicit specification (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:24:28.371#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3403#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:24:19.130960] 0 files are scheduled for undeploy based on explicit specification (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:24:28.371#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3403#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:24:19.131015] Deploying to the container "CAPDEMO_1"... (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:24:28.371#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3403#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:24:19.410290] Starting make in the container "CAPDEMO_1" with 0 files to deploy, 0 files to undeploy... (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:24:28.371#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3403#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:24:19.410378] Disabling table replication for the container schema "CAPDEMO_1"... (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:24:28.371#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3403#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:24:19.410509] Disabling table replication for the container schema "CAPDEMO_1"... ok (0s 10ms) (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:24:28.371#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3403#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:24:19.410543] Migrating libraries... (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:24:28.371#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3403#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:24:19.412544] Migrating libraries... ok (0s 8ms) (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:24:28.371#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3403#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:24:19.412576] Making... (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:24:28.371#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3403#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:24:19.412580] Preparing... (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:24:28.371#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3403#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:24:19.412585] Preparing... ok (0s 0ms) (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:24:28.371#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3403#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:24:19.412588] Preparing the make transaction... (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:24:28.371#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3403#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:24:19.412592] Preparing the make transaction... ok (0s 11ms) (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:24:28.371#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3403#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:24:19.412596] Calculating dependencies... (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:24:28.371#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3403#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:24:19.412612] Expanding... (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:24:28.371#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3403#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:24:19.412642] Expanding... ok (0s 5ms) (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:24:28.371#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3403#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:24:19.412814] Precompiling... (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:24:28.371#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3403#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:24:19.412833] Precompiling... ok (0s 0ms) (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:24:28.371#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3403#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:24:19.412838] Merging... (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:24:28.371#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3403#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:24:19.412846] Merging... ok (0s 0ms) (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:24:28.371#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3403#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:24:19.413211] Calculating dependencies... ok (0s 5ms) (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:24:28.371#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3403#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:24:19.413229] No make necessary (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:24:28.372#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3403#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:24:19.416188] Making... ok (0s 40ms) (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:24:28.372#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3403#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:24:19.416224] Enabling table replication for the container schema "CAPDEMO_1"... (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:24:28.372#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3403#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:24:19.416258] Enabling table replication for the container schema "CAPDEMO_1"... ok (0s 8ms) (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:24:28.372#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3403#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:24:19.416263] Starting make in the container "CAPDEMO_1" with 0 files to deploy, 0 files to undeploy... ok (0s 71ms) (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:24:28.372#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3403#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:24:19.417564] Deploying to the container "CAPDEMO_1"... ok (0s 287ms) (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:24:28.372#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3403#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:24:19.417978] No default-access-role handling needed; global role "CAPDEMO_1::access_role" will not be adapted (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:24:28.372#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3403#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:24:19.418137] Unlocking the container "CAPDEMO_1"... (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:24:28.372#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3403#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:24:19.419271] Unlocking the container "CAPDEMO_1"... ok (0s 1ms) (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:24:28.372#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3403#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:24:19.419536] Deployment to container CAPDEMO_1 done [Deployment ID: none]. (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:24:28.372#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3403#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:24:19.420837] Deployment ended at 2026-07-08 11:24:19 (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:24:28.372#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3403#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:24:19.421386] (2s 133ms) (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:24:28.372#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3403#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:24:19.444218] npm notice (STDERR, APP/TASK/deploy)#
+#2026 07 08 11:24:28.372#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3403#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:24:19.444252] npm notice New minor version of npm available! 11.12.1 -> 11.18.0 (STDERR, APP/TASK/deploy)#
+#2026 07 08 11:24:28.372#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3403#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:24:19.444255] npm notice Changelog: https://github.com/npm/cli/releases/tag/v11.18.0 (STDERR, APP/TASK/deploy)#
+#2026 07 08 11:24:28.372#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3403#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:24:19.444260] npm notice To update run: npm install -g npm@11.18.0 (STDERR, APP/TASK/deploy)#
+#2026 07 08 11:24:28.372#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3403#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:24:19.444263] npm notice (STDERR, APP/TASK/deploy)#
+#2026 07 08 11:24:28.372#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3403#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:24:19.525533] Exit status 0 (STDOUT, APP/TASK/deploy)#
+#2026 07 08 11:24:28.372#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3403#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:24:20.091136] Cell c839c7b1-088e-41af-b9b7-66256aacd457 stopping instance d6b59f08-6725-4862-b3ea-7ed24a5c86f2 (STDOUT, CELL)#
+#2026 07 08 11:24:28.372#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3403#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:24:20.091192] Cell c839c7b1-088e-41af-b9b7-66256aacd457 destroying container for instance d6b59f08-6725-4862-b3ea-7ed24a5c86f2 (STDOUT, CELL)#
+#2026 07 08 11:24:28.372#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-db-deployer#flowable-async-job-executor-thread-3403#
+[PollExecuteTaskStatusExecution] c2ec6037-1c21-42d0-bf5a-ce1d3844ff11 [2026-07-08T11:24:22.577626] Cell c839c7b1-088e-41af-b9b7-66256aacd457 successfully destroyed container for instance d6b59f08-6725-4862-b3ea-7ed24a5c86f2 (STDOUT, CELL)#

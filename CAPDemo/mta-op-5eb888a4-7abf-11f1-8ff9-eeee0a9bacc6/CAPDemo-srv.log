@@ -1,0 +1,936 @@
+#2026 07 08 11:23:37.656#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:11:44.879540] {"level":"info","logger":"cds","timestamp":"2026-07-08T11:11:44.878Z","layer":"cds","component_type":"application","container_id":"10.32.3.6","component_id":"21701de8-692b-4de8-9cec-8f86512ce028","component_name":"CAPDemo-srv","component_instance":0,"source_instance":0,"organization_name":"aaeece37trial","organization_id":"6c2bf840-3390-4b9c-b6a0-8381af146155","space_name":"dev","space_id":"8b1e9ccc-454c-450a-a818-d7c4e747b4f8","msg":"loaded model from 1 file(s):\n ","type":"log"} (STDOUT, APP/PROC/WEB)#
+#2026 07 08 11:23:37.656#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:11:44.880458] srv/csn.json (STDOUT, APP/PROC/WEB)#
+#2026 07 08 11:23:37.656#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:11:45.173132] {"level":"info","logger":"cds","timestamp":"2026-07-08T11:11:45.171Z","layer":"cds","component_type":"application","container_id":"10.32.3.6","component_id":"21701de8-692b-4de8-9cec-8f86512ce028","component_name":"CAPDemo-srv","component_instance":0,"source_instance":0,"organization_name":"aaeece37trial","organization_id":"6c2bf840-3390-4b9c-b6a0-8381af146155","space_name":"dev","space_id":"8b1e9ccc-454c-450a-a818-d7c4e747b4f8","msg":"connect to db > hana {\n  database_id: '77709192-b603-43ae-bdf3-75e641dd3c72',\n  host: '77709192-b603-43ae-bdf3-75e641dd3c72.hna1.prod-us10.hanacloud.ondemand.com',\n  port: '443',\n  driver: 'com.sap.db.jdbc.Driver',\n  url: 'jdbc:sap://77709192-b603-43ae-bdf3-75e641dd3c72.hna1.prod-us10.hanacloud.ondemand.com:443?encrypt=true&validateCertificate=true&currentschema=CAPDEMO_1',\n  schema: 'CAPDEMO_1',\n  certificate: '...',\n  hdi_user: 'CAPDEMO_1_DFD2XR09795PB7HBCPARK6Z5J_DT',\n  hdi_password: '...',\n  user: 'CAPDEMO_1_DFD2XR09795PB7HBCPARK6Z5J_RT',\n  password: '...'\n}","type":"log"} (STDOUT, APP/PROC/WEB)#
+#2026 07 08 11:23:37.656#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:11:45.211101] {"level":"info","logger":"cds","timestamp":"2026-07-08T11:11:45.210Z","layer":"cds","component_type":"application","container_id":"10.32.3.6","component_id":"21701de8-692b-4de8-9cec-8f86512ce028","component_name":"CAPDemo-srv","component_instance":0,"source_instance":0,"organization_name":"aaeece37trial","organization_id":"6c2bf840-3390-4b9c-b6a0-8381af146155","space_name":"dev","space_id":"8b1e9ccc-454c-450a-a818-d7c4e747b4f8","msg":"using auth strategy { kind: 'jwt' }","type":"log"} (STDOUT, APP/PROC/WEB)#
+#2026 07 08 11:23:37.656#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:11:45.212704] node:internal/modules/cjs/loader:1476 (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.656#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:11:45.212724] const err = new Error(message); (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.656#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:11:45.212728] ^ (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.656#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:11:45.212736] Error: Cannot find '@sap/xssec'. Make sure to install it with 'npm i @sap/xssec' (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.656#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:11:45.212739] Cannot find module '@sap/xssec' (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.656#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:11:45.212742] Require stack: (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.656#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:11:45.212744] - /home/vcap/app/node_modules/@sap/cds/lib/srv/middlewares/auth/xssec.js (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.656#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:11:45.212751] - /home/vcap/app/node_modules/@sap/cds/lib/srv/middlewares/auth/jwt-auth.js (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.656#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:11:45.212753] - /home/vcap/app/node_modules/@sap/cds/lib/srv/middlewares/auth/index.js (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.656#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:11:45.212755] - /home/vcap/app/node_modules/@sap/cds/lib/srv/middlewares/index.js (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.656#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:11:45.212759] - /home/vcap/app/node_modules/@sap/cds/lib/index.js (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.656#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:11:45.212764] - /home/vcap/app/node_modules/@sap/cds/bin/serve.js (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.656#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:11:45.212767] at Module._resolveFilename (node:internal/modules/cjs/loader:1476:15) (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.656#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:11:45.212770] at wrapResolveFilename (node:internal/modules/cjs/loader:1049:27) (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.656#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:11:45.212773] at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1073:10) (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.656#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:11:45.212776] at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1094:12) (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.656#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:11:45.212779] at Module._load (node:internal/modules/cjs/loader:1262:25) (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.656#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:11:45.212784] at wrapModuleLoad (node:internal/modules/cjs/loader:255:19) (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.656#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:11:45.212789] at Module.require (node:internal/modules/cjs/loader:1576:12) (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.656#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:11:45.212791] at require (node:internal/modules/helpers:153:16) (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.656#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:11:45.212795] at Object.<anonymous> (/home/vcap/app/node_modules/@sap/cds/lib/srv/middlewares/auth/xssec.js:2:17) (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.656#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:11:45.212800] at Module._compile (node:internal/modules/cjs/loader:1830:14) { (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.656#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:11:45.212803] code: 'MODULE_NOT_FOUND', (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.656#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:11:45.212806] requireStack: [ (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.656#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:11:45.212811] '/home/vcap/app/node_modules/@sap/cds/lib/srv/middlewares/auth/xssec.js', (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.656#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:11:45.212818] '/home/vcap/app/node_modules/@sap/cds/lib/srv/middlewares/auth/jwt-auth.js', (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.656#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:11:45.212820] '/home/vcap/app/node_modules/@sap/cds/lib/srv/middlewares/auth/index.js', (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.656#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:11:45.212823] '/home/vcap/app/node_modules/@sap/cds/lib/srv/middlewares/index.js', (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.656#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:11:45.212825] '/home/vcap/app/node_modules/@sap/cds/lib/index.js', (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.656#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:11:45.212827] '/home/vcap/app/node_modules/@sap/cds/bin/serve.js' (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.656#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:11:45.212830] ] (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.656#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:11:45.212833] } (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.656#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:11:45.213039] Node.js v24.15.0 (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.656#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:11:45.234162] npm notice (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.656#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:11:45.234191] npm notice New minor version of npm available! 11.12.1 -> 11.18.0 (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:11:45.234195] npm notice Changelog: https://github.com/npm/cli/releases/tag/v11.18.0 (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:11:45.234198] npm notice To update run: npm install -g npm@11.18.0 (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:11:45.234201] npm notice (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:11:45.314344] Exit status 1 (STDOUT, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:11:53.226953] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 stopping instance 2d469b49-8a42-4a6a-5c55-a24c (STDOUT, CELL)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:11:53.226983] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 destroying container for instance 2d469b49-8a42-4a6a-5c55-a24c (STDOUT, CELL)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:11:53.245189] Process has crashed with type: "web" (STDOUT, API)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:11:53.260992] App instance exited with guid 21701de8-692b-4de8-9cec-8f86512ce028 payload: {"instance"=>"2d469b49-8a42-4a6a-5c55-a24c", "index"=>0, "cell_id"=>"77283d80-dfa7-40ba-ba4e-265aef112085", "reason"=>"CRASHED", "exit_description"=>"APP/PROC/WEB: Exited with status 1", "crash_count"=>4, "crash_timestamp"=>1783509113216817049, "version"=>"81a9c6bc-b9fc-4ac7-b121-167d3afff0d5"} (STDOUT, API)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:11:53.580389] Exit status 137 (STDOUT, PROXY)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:11:56.012326] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 successfully destroyed container for instance 2d469b49-8a42-4a6a-5c55-a24c (STDOUT, CELL)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:13:13.356430] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 creating container for instance 7e367fa2-4a5c-4245-4b40-8764 (STDOUT, CELL)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:13:14.340551] Security group rules were updated (STDOUT, CELL)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:13:14.435910] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 successfully created container for instance 7e367fa2-4a5c-4245-4b40-8764 (STDOUT, CELL)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:13:14.676167] Downloading droplet... (STDOUT, CELL)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:13:16.388360] Downloaded droplet (STDOUT, CELL)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:13:16.388523] Starting health monitoring of container (STDOUT, CELL)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:13:16.539229] Invoking pre-start scripts. (STDOUT, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:13:16.796555] Invoking start command. (STDOUT, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:13:17.255704] > CAPDemo@1.0.0 start (STDOUT, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:13:17.255736] > cds-serve (STDOUT, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:13:17.590837] {"level":"info","logger":"cds","timestamp":"2026-07-08T11:13:17.589Z","layer":"cds","component_type":"application","container_id":"10.32.3.6","component_id":"21701de8-692b-4de8-9cec-8f86512ce028","component_name":"CAPDemo-srv","component_instance":0,"source_instance":0,"organization_name":"aaeece37trial","organization_id":"6c2bf840-3390-4b9c-b6a0-8381af146155","space_name":"dev","space_id":"8b1e9ccc-454c-450a-a818-d7c4e747b4f8","msg":"loaded model from 1 file(s):\n ","type":"log"} (STDOUT, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:13:17.591497] srv/csn.json (STDOUT, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:13:17.895257] {"level":"info","logger":"cds","timestamp":"2026-07-08T11:13:17.894Z","layer":"cds","component_type":"application","container_id":"10.32.3.6","component_id":"21701de8-692b-4de8-9cec-8f86512ce028","component_name":"CAPDemo-srv","component_instance":0,"source_instance":0,"organization_name":"aaeece37trial","organization_id":"6c2bf840-3390-4b9c-b6a0-8381af146155","space_name":"dev","space_id":"8b1e9ccc-454c-450a-a818-d7c4e747b4f8","msg":"connect to db > hana {\n  database_id: '77709192-b603-43ae-bdf3-75e641dd3c72',\n  host: '77709192-b603-43ae-bdf3-75e641dd3c72.hna1.prod-us10.hanacloud.ondemand.com',\n  port: '443',\n  driver: 'com.sap.db.jdbc.Driver',\n  url: 'jdbc:sap://77709192-b603-43ae-bdf3-75e641dd3c72.hna1.prod-us10.hanacloud.ondemand.com:443?encrypt=true&validateCertificate=true&currentschema=CAPDEMO_1',\n  schema: 'CAPDEMO_1',\n  certificate: '...',\n  hdi_user: 'CAPDEMO_1_DFD2XR09795PB7HBCPARK6Z5J_DT',\n  hdi_password: '...',\n  user: 'CAPDEMO_1_DFD2XR09795PB7HBCPARK6Z5J_RT',\n  password: '...'\n}","type":"log"} (STDOUT, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:13:17.936206] {"level":"info","logger":"cds","timestamp":"2026-07-08T11:13:17.935Z","layer":"cds","component_type":"application","container_id":"10.32.3.6","component_id":"21701de8-692b-4de8-9cec-8f86512ce028","component_name":"CAPDemo-srv","component_instance":0,"source_instance":0,"organization_name":"aaeece37trial","organization_id":"6c2bf840-3390-4b9c-b6a0-8381af146155","space_name":"dev","space_id":"8b1e9ccc-454c-450a-a818-d7c4e747b4f8","msg":"using auth strategy { kind: 'jwt' }","type":"log"} (STDOUT, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:13:17.938294] node:internal/modules/cjs/loader:1476 (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:13:17.938323] const err = new Error(message); (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:13:17.938327] ^ (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:13:17.938331] Error: Cannot find '@sap/xssec'. Make sure to install it with 'npm i @sap/xssec' (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:13:17.938334] Cannot find module '@sap/xssec' (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:13:17.938341] Require stack: (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:13:17.938344] - /home/vcap/app/node_modules/@sap/cds/lib/srv/middlewares/auth/xssec.js (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:13:17.938346] - /home/vcap/app/node_modules/@sap/cds/lib/srv/middlewares/auth/jwt-auth.js (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:13:17.938349] - /home/vcap/app/node_modules/@sap/cds/lib/srv/middlewares/auth/index.js (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:13:17.938351] - /home/vcap/app/node_modules/@sap/cds/lib/srv/middlewares/index.js (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:13:17.938358] - /home/vcap/app/node_modules/@sap/cds/lib/index.js (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:13:17.938360] - /home/vcap/app/node_modules/@sap/cds/bin/serve.js (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:13:17.938362] at Module._resolveFilename (node:internal/modules/cjs/loader:1476:15) (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:13:17.938365] at wrapResolveFilename (node:internal/modules/cjs/loader:1049:27) (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:13:17.938368] at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1073:10) (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:13:17.938370] at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1094:12) (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:13:17.938373] at Module._load (node:internal/modules/cjs/loader:1262:25) (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:13:17.938375] at wrapModuleLoad (node:internal/modules/cjs/loader:255:19) (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:13:17.938378] at Module.require (node:internal/modules/cjs/loader:1576:12) (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:13:17.938380] at require (node:internal/modules/helpers:153:16) (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:13:17.938385] at Object.<anonymous> (/home/vcap/app/node_modules/@sap/cds/lib/srv/middlewares/auth/xssec.js:2:17) (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:13:17.938388] at Module._compile (node:internal/modules/cjs/loader:1830:14) { (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:13:17.938393] code: 'MODULE_NOT_FOUND', (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:13:17.938396] requireStack: [ (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:13:17.938398] '/home/vcap/app/node_modules/@sap/cds/lib/srv/middlewares/auth/xssec.js', (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:13:17.938400] '/home/vcap/app/node_modules/@sap/cds/lib/srv/middlewares/auth/jwt-auth.js', (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:13:17.938403] '/home/vcap/app/node_modules/@sap/cds/lib/srv/middlewares/auth/index.js', (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:13:17.938405] '/home/vcap/app/node_modules/@sap/cds/lib/srv/middlewares/index.js', (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:13:17.938408] '/home/vcap/app/node_modules/@sap/cds/lib/index.js', (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:13:17.938411] '/home/vcap/app/node_modules/@sap/cds/bin/serve.js' (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:13:17.938413] ] (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:13:17.938416] } (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:13:17.938499] Node.js v24.15.0 (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:13:17.955997] npm notice (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:13:17.956029] npm notice New minor version of npm available! 11.12.1 -> 11.18.0 (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:13:17.956036] npm notice Changelog: https://github.com/npm/cli/releases/tag/v11.18.0 (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:13:17.956039] npm notice To update run: npm install -g npm@11.18.0 (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:13:17.956042] npm notice (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:13:18.025873] Exit status 1 (STDOUT, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:13:23.969647] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 stopping instance 7e367fa2-4a5c-4245-4b40-8764 (STDOUT, CELL)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:13:23.969688] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 destroying container for instance 7e367fa2-4a5c-4245-4b40-8764 (STDOUT, CELL)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:13:23.989596] Process has crashed with type: "web" (STDOUT, API)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:13:24.003117] App instance exited with guid 21701de8-692b-4de8-9cec-8f86512ce028 payload: {"instance"=>"7e367fa2-4a5c-4245-4b40-8764", "index"=>0, "cell_id"=>"77283d80-dfa7-40ba-ba4e-265aef112085", "reason"=>"CRASHED", "exit_description"=>"APP/PROC/WEB: Exited with status 1", "crash_count"=>5, "crash_timestamp"=>1783509203958101380, "version"=>"81a9c6bc-b9fc-4ac7-b121-167d3afff0d5"} (STDOUT, API)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:13:24.197054] Exit status 137 (STDOUT, PROXY)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:13:26.432416] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 successfully destroyed container for instance 7e367fa2-4a5c-4245-4b40-8764 (STDOUT, CELL)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:15:49.748158] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 creating container for instance 4a09559d-e097-45dd-525b-ff9a (STDOUT, CELL)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:15:51.449558] Security group rules were updated (STDOUT, CELL)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:15:51.547830] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 successfully created container for instance 4a09559d-e097-45dd-525b-ff9a (STDOUT, CELL)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:15:52.210982] Downloading droplet... (STDOUT, CELL)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:15:55.035819] Downloaded droplet (STDOUT, CELL)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:15:55.035937] Starting health monitoring of container (STDOUT, CELL)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:15:55.188764] Invoking pre-start scripts. (STDOUT, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:15:55.406170] Invoking start command. (STDOUT, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:15:55.909625] > CAPDemo@1.0.0 start (STDOUT, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:15:55.909655] > cds-serve (STDOUT, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:15:56.229889] {"level":"info","logger":"cds","timestamp":"2026-07-08T11:15:56.228Z","layer":"cds","component_type":"application","container_id":"10.32.3.6","component_id":"21701de8-692b-4de8-9cec-8f86512ce028","component_name":"CAPDemo-srv","component_instance":0,"source_instance":0,"organization_name":"aaeece37trial","organization_id":"6c2bf840-3390-4b9c-b6a0-8381af146155","space_name":"dev","space_id":"8b1e9ccc-454c-450a-a818-d7c4e747b4f8","msg":"loaded model from 1 file(s):\n ","type":"log"} (STDOUT, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:15:56.230289] srv/csn.json (STDOUT, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:15:56.500641] {"level":"info","logger":"cds","timestamp":"2026-07-08T11:15:56.499Z","layer":"cds","component_type":"application","container_id":"10.32.3.6","component_id":"21701de8-692b-4de8-9cec-8f86512ce028","component_name":"CAPDemo-srv","component_instance":0,"source_instance":0,"organization_name":"aaeece37trial","organization_id":"6c2bf840-3390-4b9c-b6a0-8381af146155","space_name":"dev","space_id":"8b1e9ccc-454c-450a-a818-d7c4e747b4f8","msg":"connect to db > hana {\n  database_id: '77709192-b603-43ae-bdf3-75e641dd3c72',\n  host: '77709192-b603-43ae-bdf3-75e641dd3c72.hna1.prod-us10.hanacloud.ondemand.com',\n  port: '443',\n  driver: 'com.sap.db.jdbc.Driver',\n  url: 'jdbc:sap://77709192-b603-43ae-bdf3-75e641dd3c72.hna1.prod-us10.hanacloud.ondemand.com:443?encrypt=true&validateCertificate=true&currentschema=CAPDEMO_1',\n  schema: 'CAPDEMO_1',\n  certificate: '...',\n  hdi_user: 'CAPDEMO_1_DFD2XR09795PB7HBCPARK6Z5J_DT',\n  hdi_password: '...',\n  user: 'CAPDEMO_1_DFD2XR09795PB7HBCPARK6Z5J_RT',\n  password: '...'\n}","type":"log"} (STDOUT, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:15:56.537836] {"level":"info","logger":"cds","timestamp":"2026-07-08T11:15:56.537Z","layer":"cds","component_type":"application","container_id":"10.32.3.6","component_id":"21701de8-692b-4de8-9cec-8f86512ce028","component_name":"CAPDemo-srv","component_instance":0,"source_instance":0,"organization_name":"aaeece37trial","organization_id":"6c2bf840-3390-4b9c-b6a0-8381af146155","space_name":"dev","space_id":"8b1e9ccc-454c-450a-a818-d7c4e747b4f8","msg":"using auth strategy { kind: 'jwt' }","type":"log"} (STDOUT, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:15:56.540338] node:internal/modules/cjs/loader:1476 (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:15:56.540360] const err = new Error(message); (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:15:56.540365] ^ (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:15:56.540369] Error: Cannot find '@sap/xssec'. Make sure to install it with 'npm i @sap/xssec' (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:15:56.540378] Cannot find module '@sap/xssec' (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:15:56.540381] Require stack: (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:15:56.540384] - /home/vcap/app/node_modules/@sap/cds/lib/srv/middlewares/auth/xssec.js (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:15:56.540391] - /home/vcap/app/node_modules/@sap/cds/lib/srv/middlewares/auth/jwt-auth.js (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:15:56.540393] - /home/vcap/app/node_modules/@sap/cds/lib/srv/middlewares/auth/index.js (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:15:56.540395] - /home/vcap/app/node_modules/@sap/cds/lib/srv/middlewares/index.js (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:15:56.540399] - /home/vcap/app/node_modules/@sap/cds/lib/index.js (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:15:56.540402] - /home/vcap/app/node_modules/@sap/cds/bin/serve.js (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:15:56.540408] at Module._resolveFilename (node:internal/modules/cjs/loader:1476:15) (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:15:56.540410] at wrapResolveFilename (node:internal/modules/cjs/loader:1049:27) (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:15:56.540414] at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1073:10) (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:15:56.540416] at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1094:12) (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:15:56.540419] at Module._load (node:internal/modules/cjs/loader:1262:25) (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:15:56.540421] at wrapModuleLoad (node:internal/modules/cjs/loader:255:19) (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:15:56.540423] at Module.require (node:internal/modules/cjs/loader:1576:12) (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:15:56.540425] at require (node:internal/modules/helpers:153:16) (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:15:56.540430] at Object.<anonymous> (/home/vcap/app/node_modules/@sap/cds/lib/srv/middlewares/auth/xssec.js:2:17) (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:15:56.540432] at Module._compile (node:internal/modules/cjs/loader:1830:14) { (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:15:56.540435] code: 'MODULE_NOT_FOUND', (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:15:56.540438] requireStack: [ (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:15:56.540442] '/home/vcap/app/node_modules/@sap/cds/lib/srv/middlewares/auth/xssec.js', (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:15:56.540446] '/home/vcap/app/node_modules/@sap/cds/lib/srv/middlewares/auth/jwt-auth.js', (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:15:56.540452] '/home/vcap/app/node_modules/@sap/cds/lib/srv/middlewares/auth/index.js', (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:15:56.540455] '/home/vcap/app/node_modules/@sap/cds/lib/srv/middlewares/index.js', (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:15:56.540458] '/home/vcap/app/node_modules/@sap/cds/lib/index.js', (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:15:56.540461] '/home/vcap/app/node_modules/@sap/cds/bin/serve.js' (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:15:56.540464] ] (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:15:56.540467] } (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:15:56.540470] Node.js v24.15.0 (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:15:56.557180] npm notice (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:15:56.557208] npm notice New minor version of npm available! 11.12.1 -> 11.18.0 (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:15:56.557212] npm notice Changelog: https://github.com/npm/cli/releases/tag/v11.18.0 (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:15:56.557216] npm notice To update run: npm install -g npm@11.18.0 (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:15:56.557222] npm notice (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:15:56.641675] Exit status 1 (STDOUT, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:16:03.664285] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 stopping instance 4a09559d-e097-45dd-525b-ff9a (STDOUT, CELL)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:16:03.664353] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 destroying container for instance 4a09559d-e097-45dd-525b-ff9a (STDOUT, CELL)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:16:03.684721] Process has crashed with type: "web" (STDOUT, API)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:16:03.721178] App instance exited with guid 21701de8-692b-4de8-9cec-8f86512ce028 payload: {"instance"=>"4a09559d-e097-45dd-525b-ff9a", "index"=>0, "cell_id"=>"77283d80-dfa7-40ba-ba4e-265aef112085", "reason"=>"CRASHED", "exit_description"=>"APP/PROC/WEB: Exited with status 1", "crash_count"=>6, "crash_timestamp"=>1783509363660245354, "version"=>"81a9c6bc-b9fc-4ac7-b121-167d3afff0d5"} (STDOUT, API)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:16:04.201582] Exit status 137 (STDOUT, PROXY)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:16:06.148555] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 successfully destroyed container for instance 4a09559d-e097-45dd-525b-ff9a (STDOUT, CELL)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:20:32.174850] Cell 684caff8-89cd-492b-be01-b3d0835f1763 creating container for instance 8ee15407-4262-449f-48b3-dab4 (STDOUT, CELL)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:20:33.122149] Security group rules were updated (STDOUT, CELL)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:20:33.221633] Cell 684caff8-89cd-492b-be01-b3d0835f1763 successfully created container for instance 8ee15407-4262-449f-48b3-dab4 (STDOUT, CELL)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:20:34.551828] Downloading droplet... (STDOUT, CELL)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:20:42.891478] Downloaded droplet (96.9M) (STDOUT, CELL)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:20:42.891845] Starting health monitoring of container (STDOUT, CELL)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:20:43.029138] Invoking pre-start scripts. (STDOUT, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:20:43.265229] Invoking start command. (STDOUT, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:20:43.753724] > CAPDemo@1.0.0 start (STDOUT, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:20:43.753755] > cds-serve (STDOUT, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:20:44.027986] {"level":"info","logger":"cds","timestamp":"2026-07-08T11:20:44.026Z","layer":"cds","component_type":"application","container_id":"10.32.1.6","component_id":"21701de8-692b-4de8-9cec-8f86512ce028","component_name":"CAPDemo-srv","component_instance":0,"source_instance":0,"organization_name":"aaeece37trial","organization_id":"6c2bf840-3390-4b9c-b6a0-8381af146155","space_name":"dev","space_id":"8b1e9ccc-454c-450a-a818-d7c4e747b4f8","msg":"loaded model from 1 file(s):\n ","type":"log"} (STDOUT, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:20:44.028476] srv/csn.json (STDOUT, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:20:44.275727] {"level":"info","logger":"cds","timestamp":"2026-07-08T11:20:44.273Z","layer":"cds","component_type":"application","container_id":"10.32.1.6","component_id":"21701de8-692b-4de8-9cec-8f86512ce028","component_name":"CAPDemo-srv","component_instance":0,"source_instance":0,"organization_name":"aaeece37trial","organization_id":"6c2bf840-3390-4b9c-b6a0-8381af146155","space_name":"dev","space_id":"8b1e9ccc-454c-450a-a818-d7c4e747b4f8","msg":"connect to db > hana {\n  database_id: '77709192-b603-43ae-bdf3-75e641dd3c72',\n  host: '77709192-b603-43ae-bdf3-75e641dd3c72.hna1.prod-us10.hanacloud.ondemand.com',\n  port: '443',\n  driver: 'com.sap.db.jdbc.Driver',\n  url: 'jdbc:sap://77709192-b603-43ae-bdf3-75e641dd3c72.hna1.prod-us10.hanacloud.ondemand.com:443?encrypt=true&validateCertificate=true&currentschema=CAPDEMO_1',\n  schema: 'CAPDEMO_1',\n  certificate: '...',\n  hdi_user: 'CAPDEMO_1_DFD2XR09795PB7HBCPARK6Z5J_DT',\n  hdi_password: '...',\n  user: 'CAPDEMO_1_DFD2XR09795PB7HBCPARK6Z5J_RT',\n  password: '...'\n}","type":"log"} (STDOUT, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:20:44.309204] {"level":"info","logger":"cds","timestamp":"2026-07-08T11:20:44.308Z","layer":"cds","component_type":"application","container_id":"10.32.1.6","component_id":"21701de8-692b-4de8-9cec-8f86512ce028","component_name":"CAPDemo-srv","component_instance":0,"source_instance":0,"organization_name":"aaeece37trial","organization_id":"6c2bf840-3390-4b9c-b6a0-8381af146155","space_name":"dev","space_id":"8b1e9ccc-454c-450a-a818-d7c4e747b4f8","msg":"using auth strategy { kind: 'jwt' }","type":"log"} (STDOUT, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:20:44.310915] node:internal/modules/cjs/loader:1476 (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:20:44.310937] const err = new Error(message); (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:20:44.310942] ^ (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:20:44.310953] Error: Cannot find '@sap/xssec'. Make sure to install it with 'npm i @sap/xssec' (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:20:44.310958] Cannot find module '@sap/xssec' (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:20:44.310960] Require stack: (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:20:44.310963] - /home/vcap/app/node_modules/@sap/cds/lib/srv/middlewares/auth/xssec.js (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:20:44.310966] - /home/vcap/app/node_modules/@sap/cds/lib/srv/middlewares/auth/jwt-auth.js (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:20:44.310969] - /home/vcap/app/node_modules/@sap/cds/lib/srv/middlewares/auth/index.js (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:20:44.310972] - /home/vcap/app/node_modules/@sap/cds/lib/srv/middlewares/index.js (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:20:44.310976] - /home/vcap/app/node_modules/@sap/cds/lib/index.js (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:20:44.310978] - /home/vcap/app/node_modules/@sap/cds/bin/serve.js (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:20:44.310981] at Module._resolveFilename (node:internal/modules/cjs/loader:1476:15) (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:20:44.310983] at wrapResolveFilename (node:internal/modules/cjs/loader:1049:27) (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:20:44.310987] at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1073:10) (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:20:44.310993] at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1094:12) (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:20:44.310998] at Module._load (node:internal/modules/cjs/loader:1262:25) (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:20:44.311001] at wrapModuleLoad (node:internal/modules/cjs/loader:255:19) (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:20:44.311004] at Module.require (node:internal/modules/cjs/loader:1576:12) (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:20:44.311006] at require (node:internal/modules/helpers:153:16) (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:20:44.311010] at Object.<anonymous> (/home/vcap/app/node_modules/@sap/cds/lib/srv/middlewares/auth/xssec.js:2:17) (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:20:44.311012] at Module._compile (node:internal/modules/cjs/loader:1830:14) { (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:20:44.311015] code: 'MODULE_NOT_FOUND', (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:20:44.311018] requireStack: [ (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:20:44.311023] '/home/vcap/app/node_modules/@sap/cds/lib/srv/middlewares/auth/xssec.js', (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:20:44.311025] '/home/vcap/app/node_modules/@sap/cds/lib/srv/middlewares/auth/jwt-auth.js', (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:20:44.311028] '/home/vcap/app/node_modules/@sap/cds/lib/srv/middlewares/auth/index.js', (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:20:44.311031] '/home/vcap/app/node_modules/@sap/cds/lib/srv/middlewares/index.js', (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:20:44.311033] '/home/vcap/app/node_modules/@sap/cds/lib/index.js', (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:20:44.311036] '/home/vcap/app/node_modules/@sap/cds/bin/serve.js' (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:20:44.311038] ] (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:20:44.311041] } (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:20:44.311044] Node.js v24.15.0 (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:20:44.326770] npm notice (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:20:44.326822] npm notice New minor version of npm available! 11.12.1 -> 11.18.0 (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:20:44.326825] npm notice Changelog: https://github.com/npm/cli/releases/tag/v11.18.0 (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:20:44.326829] npm notice To update run: npm install -g npm@11.18.0 (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:20:44.326831] npm notice (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:20:44.394046] Exit status 1 (STDOUT, APP/PROC/WEB)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:20:50.122524] Cell 684caff8-89cd-492b-be01-b3d0835f1763 stopping instance 8ee15407-4262-449f-48b3-dab4 (STDOUT, CELL)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:20:50.122561] Cell 684caff8-89cd-492b-be01-b3d0835f1763 destroying container for instance 8ee15407-4262-449f-48b3-dab4 (STDOUT, CELL)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:20:50.141094] Process has crashed with type: "web" (STDOUT, API)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:20:50.155182] App instance exited with guid 21701de8-692b-4de8-9cec-8f86512ce028 payload: {"instance"=>"8ee15407-4262-449f-48b3-dab4", "index"=>0, "cell_id"=>"684caff8-89cd-492b-be01-b3d0835f1763", "reason"=>"CRASHED", "exit_description"=>"APP/PROC/WEB: Exited with status 1", "crash_count"=>7, "crash_timestamp"=>1783509650118705610, "version"=>"81a9c6bc-b9fc-4ac7-b121-167d3afff0d5"} (STDOUT, API)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:20:50.360369] Exit status 137 (STDOUT, PROXY)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:20:53.709052] Cell 684caff8-89cd-492b-be01-b3d0835f1763 successfully destroyed container for instance 8ee15407-4262-449f-48b3-dab4 (STDOUT, CELL)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:23:08.441128] Updated app with guid 21701de8-692b-4de8-9cec-8f86512ce028 ({"lifecycle"=>{"data"=>{"buildpacks"=>["nodejs_buildpack"]}, "type"=>"buildpack"}}) (STDOUT, API)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:23:08.535943] Updating process: "web" (STDOUT, API)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:23:18.953520] Uploading app package for app with guid 21701de8-692b-4de8-9cec-8f86512ce028 (STDOUT, API)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:23:19.130876] Updated app with guid 21701de8-692b-4de8-9cec-8f86512ce028 ({"environment_variables"=>"[PRIVATE DATA HIDDEN]"}) (STDOUT, API)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:23:27.994066] Stopping app with guid 21701de8-692b-4de8-9cec-8f86512ce028 (STDOUT, API)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:23:28.238195] Creating build for app with guid 21701de8-692b-4de8-9cec-8f86512ce028 (STDOUT, API)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:23:28.640468] Downloading nodejs_buildpack... (STDOUT, STG)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:23:28.689145] Downloaded nodejs_buildpack (STDOUT, STG)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:23:28.689225] Cell 684caff8-89cd-492b-be01-b3d0835f1763 creating container for instance 429fd0dc-1156-41d3-96fe-872c83c53367 (STDOUT, STG)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:23:29.697453] Security group rules were updated (STDOUT, STG)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:23:29.797489] Cell 684caff8-89cd-492b-be01-b3d0835f1763 successfully created container for instance 429fd0dc-1156-41d3-96fe-872c83c53367 (STDOUT, STG)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:23:30.065422] Downloading app package... (STDOUT, STG)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:23:30.065767] Downloading build artifacts cache... (STDOUT, STG)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:23:30.154471] Downloaded build artifacts cache (215B) (STDOUT, STG)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:23:32.516216] Downloaded app package (41.9M) (STDOUT, STG)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:23:32.640279] -----> Nodejs Buildpack version 1.9.2 (STDOUT, STG)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:23:33.019770] -----> Bootstrapping python (STDOUT, STG)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:23:33.019801] -----> Installing python 3.13.13 (STDOUT, STG)#
+#2026 07 08 11:23:37.657#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3364#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:23:33.020248] Copy [/tmp/buildpacks/17bd89c67d092631/dependencies/268a5e3743d51a14b86ea9da64439307/python_3.13.13_linux_x64_cflinuxfs4_8311abbf.tgz] (STDOUT, STG)#
+#2026 07 08 11:23:47.817#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3367#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:23:37.921023] -----> Installing binaries (STDOUT, STG)#
+#2026 07 08 11:23:47.817#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3367#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:23:37.921502] engines.node (package.json): >=20 (STDOUT, STG)#
+#2026 07 08 11:23:47.817#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3367#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:23:37.921518] engines.npm (package.json): unspecified (use default) (STDOUT, STG)#
+#2026 07 08 11:23:47.817#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3367#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:23:37.921529] [31;1m**WARNING**[0m Dangerous semver range (>) in engines.node. See: http://docs.cloudfoundry.org/buildpacks/node/node-tips.html (STDOUT, STG)#
+#2026 07 08 11:23:47.817#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3367#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:23:37.921688] -----> Installing node 24.15.0 (STDOUT, STG)#
+#2026 07 08 11:23:47.817#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3367#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:23:37.921902] Copy [/tmp/buildpacks/17bd89c67d092631/dependencies/6441e97e6386f47ec4c16cfdf8db0a17/node_24.15.0_linux_x64_cflinuxfs4_1a62d98b.tgz] (STDOUT, STG)#
+#2026 07 08 11:23:47.817#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3367#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:23:41.220147] Using default npm version: 11.12.1 (STDOUT, STG)#
+#2026 07 08 11:23:47.817#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3367#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:23:41.220183] -----> Installing yarn 1.22.22 (STDOUT, STG)#
+#2026 07 08 11:23:47.817#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3367#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:23:41.220388] Copy [/tmp/buildpacks/17bd89c67d092631/dependencies/e4fe26756e9984a665478d350474fa2e/yarn_1.22.22_linux_noarch_any-stack_b6132b86.tgz] (STDOUT, STG)#
+#2026 07 08 11:23:47.817#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3367#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:23:41.596764] Installed yarn 1.22.22 (STDOUT, STG)#
+#2026 07 08 11:23:47.817#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3367#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:23:41.596838] -----> Creating runtime environment (STDOUT, STG)#
+#2026 07 08 11:23:47.817#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3367#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:23:41.598570] NODE_ENV=production (STDOUT, STG)#
+#2026 07 08 11:23:47.817#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3367#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:23:41.598618] NODE_HOME=/tmp/contents12918216/deps/0/node (STDOUT, STG)#
+#2026 07 08 11:23:47.817#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3367#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:23:41.598723] NODE_MODULES_CACHE=true (STDOUT, STG)#
+#2026 07 08 11:23:47.817#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3367#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:23:41.598751] NODE_VERBOSE=false (STDOUT, STG)#
+#2026 07 08 11:23:47.817#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3367#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:23:41.598758] NPM_CONFIG_LOGLEVEL=error (STDOUT, STG)#
+#2026 07 08 11:23:47.817#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3367#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:23:41.598761] NPM_CONFIG_PRODUCTION=true (STDOUT, STG)#
+#2026 07 08 11:23:47.817#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3367#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:23:41.598764] -----> Building dependencies (STDOUT, STG)#
+#2026 07 08 11:23:47.817#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3367#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:23:41.598780] Prebuild detected (node_modules already exists) (STDOUT, STG)#
+#2026 07 08 11:23:47.817#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3367#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:23:41.598790] Rebuilding any native modules (STDOUT, STG)#
+#2026 07 08 11:23:47.817#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3367#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:23:42.583881] rebuilt dependencies successfully (STDOUT, STG)#
+#2026 07 08 11:23:47.817#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3367#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:23:42.585554] npm notice (STDOUT, STG)#
+#2026 07 08 11:23:47.817#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3367#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:23:42.585575] npm notice New minor version of npm available! 11.12.1 -> 11.18.0 (STDOUT, STG)#
+#2026 07 08 11:23:47.817#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3367#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:23:42.585579] npm notice Changelog: https://github.com/npm/cli/releases/tag/v11.18.0 (STDOUT, STG)#
+#2026 07 08 11:23:47.817#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3367#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:23:42.585583] npm notice To update run: npm install -g npm@11.18.0 (STDOUT, STG)#
+#2026 07 08 11:23:47.817#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3367#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:23:42.585591] npm notice (STDOUT, STG)#
+#2026 07 08 11:23:47.817#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3367#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:23:42.650136] Installing any new modules (package.json + package-lock.json) (STDOUT, STG)#
+#2026 07 08 11:23:47.817#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3367#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:23:43.426430] up to date in 682ms (STDOUT, STG)#
+#2026 07 08 11:23:47.817#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3367#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:23:43.426679] 28 packages are looking for funding (STDOUT, STG)#
+#2026 07 08 11:23:47.817#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3367#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:23:43.426950] run `npm fund` for details (STDOUT, STG)#
+#2026 07 08 11:23:47.817#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3367#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:23:44.388323] Contrast Security no credentials found. Will not write environment files. (STDOUT, STG)#
+#2026 07 08 11:24:08.079#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-2229#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:23:59.374823] Exit status 0 (STDOUT, STG)#
+#2026 07 08 11:24:08.079#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-2229#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:23:59.374887] Uploading droplet, build artifacts cache... (STDOUT, STG)#
+#2026 07 08 11:24:08.079#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-2229#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:23:59.374933] Uploading droplet... (STDOUT, STG)#
+#2026 07 08 11:24:08.079#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-2229#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:23:59.375152] Uploading build artifacts cache... (STDOUT, STG)#
+#2026 07 08 11:24:08.079#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-2229#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:23:59.406370] Uploaded build artifacts cache (225B) (STDOUT, STG)#
+#2026 07 08 11:24:08.079#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-2229#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:00.508837] Creating droplet for app with guid 21701de8-692b-4de8-9cec-8f86512ce028 (STDOUT, API)#
+#2026 07 08 11:24:08.079#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-2229#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:04.608782] Uploaded droplet (96.9M) (STDOUT, STG)#
+#2026 07 08 11:24:08.079#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-2229#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:04.642721] Uploading complete (STDOUT, STG)#
+#2026 07 08 11:24:08.079#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-2229#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:05.004686] Cell 684caff8-89cd-492b-be01-b3d0835f1763 stopping instance 429fd0dc-1156-41d3-96fe-872c83c53367 (STDOUT, STG)#
+#2026 07 08 11:24:08.079#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-2229#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:05.004734] Cell 684caff8-89cd-492b-be01-b3d0835f1763 destroying container for instance 429fd0dc-1156-41d3-96fe-872c83c53367 (STDOUT, STG)#
+#2026 07 08 11:24:08.079#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-2229#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:05.056153] Staging complete for build 429fd0dc-1156-41d3-96fe-872c83c53367 (STDOUT, API)#
+#2026 07 08 11:24:08.079#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-2229#
+[PollStageAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:07.788185] Cell 684caff8-89cd-492b-be01-b3d0835f1763 successfully destroyed container for instance 429fd0dc-1156-41d3-96fe-872c83c53367 (STDOUT, STG)#
+#2026 07 08 11:24:18.315#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3389#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:08.156335] Updated app with guid 21701de8-692b-4de8-9cec-8f86512ce028 ({:droplet_guid=>"9915f805-68e2-40e9-9718-d1bed0615320"}) (STDOUT, API)#
+#2026 07 08 11:24:18.315#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3389#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:08.379590] Creating revision for app with guid 21701de8-692b-4de8-9cec-8f86512ce028 (STDOUT, API)#
+#2026 07 08 11:24:18.315#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3389#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:08.424882] Starting app with guid 21701de8-692b-4de8-9cec-8f86512ce028 (STDOUT, API)#
+#2026 07 08 11:24:18.315#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3389#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:08.808321] Cell 684caff8-89cd-492b-be01-b3d0835f1763 creating container for instance f771f67b-1723-4ccf-5e74-64be (STDOUT, CELL)#
+#2026 07 08 11:24:18.315#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3389#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:09.774363] Security group rules were updated (STDOUT, CELL)#
+#2026 07 08 11:24:18.315#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3389#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:09.874321] Cell 684caff8-89cd-492b-be01-b3d0835f1763 successfully created container for instance f771f67b-1723-4ccf-5e74-64be (STDOUT, CELL)#
+#2026 07 08 11:24:18.315#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3389#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:10.938506] Downloading droplet... (STDOUT, CELL)#
+#2026 07 08 11:24:28.403#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-330#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:19.630482] Downloaded droplet (96.9M) (STDOUT, CELL)#
+#2026 07 08 11:24:28.403#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-330#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:19.630869] Starting health monitoring of container (STDOUT, CELL)#
+#2026 07 08 11:24:28.403#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-330#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:19.794463] Invoking pre-start scripts. (STDOUT, APP/PROC/WEB)#
+#2026 07 08 11:24:28.403#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-330#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:20.037754] Invoking start command. (STDOUT, APP/PROC/WEB)#
+#2026 07 08 11:24:28.403#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-330#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:20.554340] > CAPDemo@1.0.0 start (STDOUT, APP/PROC/WEB)#
+#2026 07 08 11:24:28.403#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-330#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:20.554370] > cds-serve (STDOUT, APP/PROC/WEB)#
+#2026 07 08 11:24:28.403#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-330#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:20.880228] {"level":"info","logger":"cds","timestamp":"2026-07-08T11:24:20.878Z","layer":"cds","component_type":"application","container_id":"10.32.1.6","component_id":"21701de8-692b-4de8-9cec-8f86512ce028","component_name":"CAPDemo-srv","component_instance":0,"source_instance":0,"organization_name":"aaeece37trial","organization_id":"6c2bf840-3390-4b9c-b6a0-8381af146155","space_name":"dev","space_id":"8b1e9ccc-454c-450a-a818-d7c4e747b4f8","msg":"loaded model from 1 file(s):\n ","type":"log"} (STDOUT, APP/PROC/WEB)#
+#2026 07 08 11:24:28.403#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-330#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:20.880660] srv/csn.json (STDOUT, APP/PROC/WEB)#
+#2026 07 08 11:24:28.403#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-330#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:21.174658] {"level":"info","logger":"cds","timestamp":"2026-07-08T11:24:21.173Z","layer":"cds","component_type":"application","container_id":"10.32.1.6","component_id":"21701de8-692b-4de8-9cec-8f86512ce028","component_name":"CAPDemo-srv","component_instance":0,"source_instance":0,"organization_name":"aaeece37trial","organization_id":"6c2bf840-3390-4b9c-b6a0-8381af146155","space_name":"dev","space_id":"8b1e9ccc-454c-450a-a818-d7c4e747b4f8","msg":"connect to db > hana {\n  database_id: '77709192-b603-43ae-bdf3-75e641dd3c72',\n  host: '77709192-b603-43ae-bdf3-75e641dd3c72.hna1.prod-us10.hanacloud.ondemand.com',\n  port: '443',\n  driver: 'com.sap.db.jdbc.Driver',\n  url: 'jdbc:sap://77709192-b603-43ae-bdf3-75e641dd3c72.hna1.prod-us10.hanacloud.ondemand.com:443?encrypt=true&validateCertificate=true&currentschema=CAPDEMO_1',\n  schema: 'CAPDEMO_1',\n  certificate: '...',\n  hdi_user: 'CAPDEMO_1_DFD2XR09795PB7HBCPARK6Z5J_DT',\n  hdi_password: '...',\n  user: 'CAPDEMO_1_DFD2XR09795PB7HBCPARK6Z5J_RT',\n  password: '...'\n}","type":"log"} (STDOUT, APP/PROC/WEB)#
+#2026 07 08 11:24:28.403#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-330#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:21.216633] {"level":"info","logger":"cds","timestamp":"2026-07-08T11:24:21.215Z","layer":"cds","component_type":"application","container_id":"10.32.1.6","component_id":"21701de8-692b-4de8-9cec-8f86512ce028","component_name":"CAPDemo-srv","component_instance":0,"source_instance":0,"organization_name":"aaeece37trial","organization_id":"6c2bf840-3390-4b9c-b6a0-8381af146155","space_name":"dev","space_id":"8b1e9ccc-454c-450a-a818-d7c4e747b4f8","msg":"using auth strategy { kind: 'jwt' }","type":"log"} (STDOUT, APP/PROC/WEB)#
+#2026 07 08 11:24:28.403#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-330#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:21.218246] node:internal/modules/cjs/loader:1476 (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:24:28.403#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-330#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:21.218300] const err = new Error(message); (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:24:28.403#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-330#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:21.218306] ^ (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:24:28.403#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-330#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:21.218310] Error: Cannot find '@sap/xssec'. Make sure to install it with 'npm i @sap/xssec' (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:24:28.403#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-330#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:21.218314] Cannot find module '@sap/xssec' (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:24:28.403#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-330#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:21.218321] Require stack: (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:24:28.403#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-330#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:21.218323] - /home/vcap/app/node_modules/@sap/cds/lib/srv/middlewares/auth/xssec.js (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:24:28.403#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-330#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:21.218326] - /home/vcap/app/node_modules/@sap/cds/lib/srv/middlewares/auth/jwt-auth.js (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:24:28.403#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-330#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:21.218328] - /home/vcap/app/node_modules/@sap/cds/lib/srv/middlewares/auth/index.js (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:24:28.403#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-330#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:21.218330] - /home/vcap/app/node_modules/@sap/cds/lib/srv/middlewares/index.js (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:24:28.403#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-330#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:21.218333] - /home/vcap/app/node_modules/@sap/cds/lib/index.js (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:24:28.403#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-330#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:21.218336] - /home/vcap/app/node_modules/@sap/cds/bin/serve.js (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:24:28.403#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-330#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:21.218342] at Module._resolveFilename (node:internal/modules/cjs/loader:1476:15) (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:24:28.403#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-330#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:21.218344] at wrapResolveFilename (node:internal/modules/cjs/loader:1049:27) (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:24:28.403#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-330#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:21.218347] at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1073:10) (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:24:28.403#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-330#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:21.218349] at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1094:12) (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:24:28.403#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-330#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:21.218351] at Module._load (node:internal/modules/cjs/loader:1262:25) (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:24:28.403#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-330#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:21.218355] at wrapModuleLoad (node:internal/modules/cjs/loader:255:19) (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:24:28.403#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-330#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:21.218364] at Module.require (node:internal/modules/cjs/loader:1576:12) (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:24:28.403#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-330#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:21.218371] at require (node:internal/modules/helpers:153:16) (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:24:28.403#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-330#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:21.218375] at Object.<anonymous> (/home/vcap/app/node_modules/@sap/cds/lib/srv/middlewares/auth/xssec.js:2:17) (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:24:28.403#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-330#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:21.218377] at Module._compile (node:internal/modules/cjs/loader:1830:14) { (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:24:28.403#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-330#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:21.218380] code: 'MODULE_NOT_FOUND', (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:24:28.403#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-330#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:21.218383] requireStack: [ (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:24:28.403#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-330#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:21.218386] '/home/vcap/app/node_modules/@sap/cds/lib/srv/middlewares/auth/xssec.js', (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:24:28.403#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-330#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:21.218388] '/home/vcap/app/node_modules/@sap/cds/lib/srv/middlewares/auth/jwt-auth.js', (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:24:28.403#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-330#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:21.218391] '/home/vcap/app/node_modules/@sap/cds/lib/srv/middlewares/auth/index.js', (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:24:28.403#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-330#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:21.218393] '/home/vcap/app/node_modules/@sap/cds/lib/srv/middlewares/index.js', (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:24:28.403#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-330#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:21.218396] '/home/vcap/app/node_modules/@sap/cds/lib/index.js', (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:24:28.403#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-330#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:21.218401] '/home/vcap/app/node_modules/@sap/cds/bin/serve.js' (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:24:28.403#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-330#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:21.218404] ] (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:24:28.403#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-330#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:21.218406] } (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:24:28.403#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-330#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:21.218433] Node.js v24.15.0 (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:24:28.403#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-330#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:21.242310] npm notice (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:24:28.403#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-330#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:21.242336] npm notice New minor version of npm available! 11.12.1 -> 11.18.0 (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:24:28.403#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-330#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:21.242340] npm notice Changelog: https://github.com/npm/cli/releases/tag/v11.18.0 (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:24:28.403#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-330#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:21.242348] npm notice To update run: npm install -g npm@11.18.0 (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:24:28.403#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-330#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:21.242350] npm notice (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:24:28.403#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-330#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:21.325593] Exit status 1 (STDOUT, APP/PROC/WEB)#
+#2026 07 08 11:24:38.460#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3410#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:29.915770] Cell 684caff8-89cd-492b-be01-b3d0835f1763 stopping instance f771f67b-1723-4ccf-5e74-64be (STDOUT, CELL)#
+#2026 07 08 11:24:38.460#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3410#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:29.915802] Cell 684caff8-89cd-492b-be01-b3d0835f1763 destroying container for instance f771f67b-1723-4ccf-5e74-64be (STDOUT, CELL)#
+#2026 07 08 11:24:38.460#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3410#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:29.926073] Process has crashed with type: "web" (STDOUT, API)#
+#2026 07 08 11:24:38.460#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3410#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:29.940130] App instance exited with guid 21701de8-692b-4de8-9cec-8f86512ce028 payload: {"instance"=>"f771f67b-1723-4ccf-5e74-64be", "index"=>0, "cell_id"=>"684caff8-89cd-492b-be01-b3d0835f1763", "reason"=>"CRASHED", "exit_description"=>"APP/PROC/WEB: Exited with status 1", "crash_count"=>1, "crash_timestamp"=>1783509869896197815, "version"=>"da1c0cdf-25f4-4fef-82fb-532dce5d9153"} (STDOUT, API)#
+#2026 07 08 11:24:38.460#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3410#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:30.126378] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 creating container for instance 352b3a69-8735-4eca-4fc8-3720 (STDOUT, CELL)#
+#2026 07 08 11:24:38.460#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3410#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:31.038870] Exit status 137 (STDOUT, PROXY)#
+#2026 07 08 11:24:38.460#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3410#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:31.229471] Security group rules were updated (STDOUT, CELL)#
+#2026 07 08 11:24:38.460#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3410#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:31.338184] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 successfully created container for instance 352b3a69-8735-4eca-4fc8-3720 (STDOUT, CELL)#
+#2026 07 08 11:24:38.460#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3410#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:31.822393] Downloading droplet... (STDOUT, CELL)#
+#2026 07 08 11:24:38.460#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3410#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:34.531169] Cell 684caff8-89cd-492b-be01-b3d0835f1763 successfully destroyed container for instance f771f67b-1723-4ccf-5e74-64be (STDOUT, CELL)#
+#2026 07 08 11:24:48.523#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3416#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:40.653485] Downloaded droplet (96.9M) (STDOUT, CELL)#
+#2026 07 08 11:24:48.523#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3416#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:40.654053] Starting health monitoring of container (STDOUT, CELL)#
+#2026 07 08 11:24:48.523#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3416#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:40.871084] Invoking pre-start scripts. (STDOUT, APP/PROC/WEB)#
+#2026 07 08 11:24:48.524#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3416#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:41.157965] Invoking start command. (STDOUT, APP/PROC/WEB)#
+#2026 07 08 11:24:48.524#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3416#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:41.683452] > CAPDemo@1.0.0 start (STDOUT, APP/PROC/WEB)#
+#2026 07 08 11:24:48.524#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3416#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:41.683482] > cds-serve (STDOUT, APP/PROC/WEB)#
+#2026 07 08 11:24:48.524#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3416#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:41.990183] {"level":"info","logger":"cds","timestamp":"2026-07-08T11:24:41.988Z","layer":"cds","component_type":"application","container_id":"10.32.3.6","component_id":"21701de8-692b-4de8-9cec-8f86512ce028","component_name":"CAPDemo-srv","component_instance":0,"source_instance":0,"organization_name":"aaeece37trial","organization_id":"6c2bf840-3390-4b9c-b6a0-8381af146155","space_name":"dev","space_id":"8b1e9ccc-454c-450a-a818-d7c4e747b4f8","msg":"loaded model from 1 file(s):\n ","type":"log"} (STDOUT, APP/PROC/WEB)#
+#2026 07 08 11:24:48.524#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3416#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:41.990595] srv/csn.json (STDOUT, APP/PROC/WEB)#
+#2026 07 08 11:24:48.524#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3416#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:42.280889] {"level":"info","logger":"cds","timestamp":"2026-07-08T11:24:42.279Z","layer":"cds","component_type":"application","container_id":"10.32.3.6","component_id":"21701de8-692b-4de8-9cec-8f86512ce028","component_name":"CAPDemo-srv","component_instance":0,"source_instance":0,"organization_name":"aaeece37trial","organization_id":"6c2bf840-3390-4b9c-b6a0-8381af146155","space_name":"dev","space_id":"8b1e9ccc-454c-450a-a818-d7c4e747b4f8","msg":"connect to db > hana {\n  database_id: '77709192-b603-43ae-bdf3-75e641dd3c72',\n  host: '77709192-b603-43ae-bdf3-75e641dd3c72.hna1.prod-us10.hanacloud.ondemand.com',\n  port: '443',\n  driver: 'com.sap.db.jdbc.Driver',\n  url: 'jdbc:sap://77709192-b603-43ae-bdf3-75e641dd3c72.hna1.prod-us10.hanacloud.ondemand.com:443?encrypt=true&validateCertificate=true&currentschema=CAPDEMO_1',\n  schema: 'CAPDEMO_1',\n  certificate: '...',\n  hdi_user: 'CAPDEMO_1_DFD2XR09795PB7HBCPARK6Z5J_DT',\n  hdi_password: '...',\n  user: 'CAPDEMO_1_DFD2XR09795PB7HBCPARK6Z5J_RT',\n  password: '...'\n}","type":"log"} (STDOUT, APP/PROC/WEB)#
+#2026 07 08 11:24:48.524#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3416#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:42.319057] {"level":"info","logger":"cds","timestamp":"2026-07-08T11:24:42.318Z","layer":"cds","component_type":"application","container_id":"10.32.3.6","component_id":"21701de8-692b-4de8-9cec-8f86512ce028","component_name":"CAPDemo-srv","component_instance":0,"source_instance":0,"organization_name":"aaeece37trial","organization_id":"6c2bf840-3390-4b9c-b6a0-8381af146155","space_name":"dev","space_id":"8b1e9ccc-454c-450a-a818-d7c4e747b4f8","msg":"using auth strategy { kind: 'jwt' }","type":"log"} (STDOUT, APP/PROC/WEB)#
+#2026 07 08 11:24:48.524#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3416#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:42.320705] node:internal/modules/cjs/loader:1476 (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:24:48.524#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3416#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:42.320726] const err = new Error(message); (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:24:48.524#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3416#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:42.320731] ^ (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:24:48.524#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3416#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:42.320735] Error: Cannot find '@sap/xssec'. Make sure to install it with 'npm i @sap/xssec' (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:24:48.524#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3416#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:42.320738] Cannot find module '@sap/xssec' (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:24:48.524#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3416#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:42.320742] Require stack: (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:24:48.524#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3416#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:42.320744] - /home/vcap/app/node_modules/@sap/cds/lib/srv/middlewares/auth/xssec.js (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:24:48.524#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3416#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:42.320746] - /home/vcap/app/node_modules/@sap/cds/lib/srv/middlewares/auth/jwt-auth.js (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:24:48.524#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3416#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:42.320748] - /home/vcap/app/node_modules/@sap/cds/lib/srv/middlewares/auth/index.js (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:24:48.524#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3416#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:42.320751] - /home/vcap/app/node_modules/@sap/cds/lib/srv/middlewares/index.js (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:24:48.524#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3416#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:42.320754] - /home/vcap/app/node_modules/@sap/cds/lib/index.js (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:24:48.524#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3416#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:42.320757] - /home/vcap/app/node_modules/@sap/cds/bin/serve.js (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:24:48.524#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3416#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:42.320760] at Module._resolveFilename (node:internal/modules/cjs/loader:1476:15) (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:24:48.524#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3416#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:42.320768] at wrapResolveFilename (node:internal/modules/cjs/loader:1049:27) (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:24:48.524#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3416#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:42.320774] at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1073:10) (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:24:48.524#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3416#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:42.320778] at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1094:12) (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:24:48.524#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3416#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:42.320781] at Module._load (node:internal/modules/cjs/loader:1262:25) (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:24:48.524#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3416#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:42.320783] at wrapModuleLoad (node:internal/modules/cjs/loader:255:19) (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:24:48.524#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3416#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:42.320785] at Module.require (node:internal/modules/cjs/loader:1576:12) (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:24:48.524#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3416#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:42.320788] at require (node:internal/modules/helpers:153:16) (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:24:48.524#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3416#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:42.320810] at Object.<anonymous> (/home/vcap/app/node_modules/@sap/cds/lib/srv/middlewares/auth/xssec.js:2:17) (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:24:48.524#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3416#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:42.320812] at Module._compile (node:internal/modules/cjs/loader:1830:14) { (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:24:48.524#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3416#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:42.320815] code: 'MODULE_NOT_FOUND', (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:24:48.524#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3416#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:42.320819] requireStack: [ (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:24:48.524#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3416#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:42.320822] '/home/vcap/app/node_modules/@sap/cds/lib/srv/middlewares/auth/xssec.js', (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:24:48.524#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3416#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:42.320824] '/home/vcap/app/node_modules/@sap/cds/lib/srv/middlewares/auth/jwt-auth.js', (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:24:48.524#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3416#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:42.320827] '/home/vcap/app/node_modules/@sap/cds/lib/srv/middlewares/auth/index.js', (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:24:48.524#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3416#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:42.320831] '/home/vcap/app/node_modules/@sap/cds/lib/srv/middlewares/index.js', (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:24:48.524#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3416#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:42.320833] '/home/vcap/app/node_modules/@sap/cds/lib/index.js', (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:24:48.524#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3416#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:42.320835] '/home/vcap/app/node_modules/@sap/cds/bin/serve.js' (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:24:48.524#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3416#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:42.320838] ] (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:24:48.524#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3416#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:42.320841] } (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:24:48.524#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3416#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:42.320843] Node.js v24.15.0 (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:24:48.524#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3416#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:42.338894] npm notice (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:24:48.524#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3416#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:42.338921] npm notice New minor version of npm available! 11.12.1 -> 11.18.0 (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:24:48.524#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3416#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:42.338926] npm notice Changelog: https://github.com/npm/cli/releases/tag/v11.18.0 (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:24:48.524#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3416#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:42.338934] npm notice To update run: npm install -g npm@11.18.0 (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:24:48.524#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3416#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:42.338937] npm notice (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:24:48.524#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-3416#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:42.426641] Exit status 1 (STDOUT, APP/PROC/WEB)#
+#2026 07 08 11:24:58.771#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-2269#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:49.220379] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 stopping instance 352b3a69-8735-4eca-4fc8-3720 (STDOUT, CELL)#
+#2026 07 08 11:24:58.771#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-2269#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:49.220413] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 destroying container for instance 352b3a69-8735-4eca-4fc8-3720 (STDOUT, CELL)#
+#2026 07 08 11:24:58.771#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-2269#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:49.224569] Process has crashed with type: "web" (STDOUT, API)#
+#2026 07 08 11:24:58.771#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-2269#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:49.240153] App instance exited with guid 21701de8-692b-4de8-9cec-8f86512ce028 payload: {"instance"=>"352b3a69-8735-4eca-4fc8-3720", "index"=>0, "cell_id"=>"77283d80-dfa7-40ba-ba4e-265aef112085", "reason"=>"CRASHED", "exit_description"=>"APP/PROC/WEB: Exited with status 1", "crash_count"=>2, "crash_timestamp"=>1783509889200756456, "version"=>"da1c0cdf-25f4-4fef-82fb-532dce5d9153"} (STDOUT, API)#
+#2026 07 08 11:24:58.771#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-2269#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:49.346631] Cell 684caff8-89cd-492b-be01-b3d0835f1763 creating container for instance d1a0cecc-3a24-4410-6cf3-77a7 (STDOUT, CELL)#
+#2026 07 08 11:24:58.771#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-2269#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:49.466834] Exit status 137 (STDOUT, PROXY)#
+#2026 07 08 11:24:58.771#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-2269#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:50.269984] Security group rules were updated (STDOUT, CELL)#
+#2026 07 08 11:24:58.771#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-2269#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:50.367727] Cell 684caff8-89cd-492b-be01-b3d0835f1763 successfully created container for instance d1a0cecc-3a24-4410-6cf3-77a7 (STDOUT, CELL)#
+#2026 07 08 11:24:58.771#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-2269#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:50.828515] Downloading droplet... (STDOUT, CELL)#
+#2026 07 08 11:24:58.771#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-2269#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:52.751699] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 successfully destroyed container for instance 352b3a69-8735-4eca-4fc8-3720 (STDOUT, CELL)#
+#2026 07 08 11:24:58.771#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-2269#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:52.874883] Downloaded droplet (STDOUT, CELL)#
+#2026 07 08 11:24:58.771#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-2269#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:52.875290] Starting health monitoring of container (STDOUT, CELL)#
+#2026 07 08 11:24:58.771#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-2269#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:53.045383] Invoking pre-start scripts. (STDOUT, APP/PROC/WEB)#
+#2026 07 08 11:24:58.771#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-2269#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:53.300629] Invoking start command. (STDOUT, APP/PROC/WEB)#
+#2026 07 08 11:24:58.771#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-2269#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:53.793135] > CAPDemo@1.0.0 start (STDOUT, APP/PROC/WEB)#
+#2026 07 08 11:24:58.771#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-2269#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:53.793159] > cds-serve (STDOUT, APP/PROC/WEB)#
+#2026 07 08 11:24:58.771#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-2269#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:54.102877] {"level":"info","logger":"cds","timestamp":"2026-07-08T11:24:54.101Z","layer":"cds","component_type":"application","container_id":"10.32.1.6","component_id":"21701de8-692b-4de8-9cec-8f86512ce028","component_name":"CAPDemo-srv","component_instance":0,"source_instance":0,"organization_name":"aaeece37trial","organization_id":"6c2bf840-3390-4b9c-b6a0-8381af146155","space_name":"dev","space_id":"8b1e9ccc-454c-450a-a818-d7c4e747b4f8","msg":"loaded model from 1 file(s):\n ","type":"log"} (STDOUT, APP/PROC/WEB)#
+#2026 07 08 11:24:58.771#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-2269#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:54.103273] srv/csn.json (STDOUT, APP/PROC/WEB)#
+#2026 07 08 11:24:58.771#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-2269#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:54.372348] {"level":"info","logger":"cds","timestamp":"2026-07-08T11:24:54.371Z","layer":"cds","component_type":"application","container_id":"10.32.1.6","component_id":"21701de8-692b-4de8-9cec-8f86512ce028","component_name":"CAPDemo-srv","component_instance":0,"source_instance":0,"organization_name":"aaeece37trial","organization_id":"6c2bf840-3390-4b9c-b6a0-8381af146155","space_name":"dev","space_id":"8b1e9ccc-454c-450a-a818-d7c4e747b4f8","msg":"connect to db > hana {\n  database_id: '77709192-b603-43ae-bdf3-75e641dd3c72',\n  host: '77709192-b603-43ae-bdf3-75e641dd3c72.hna1.prod-us10.hanacloud.ondemand.com',\n  port: '443',\n  driver: 'com.sap.db.jdbc.Driver',\n  url: 'jdbc:sap://77709192-b603-43ae-bdf3-75e641dd3c72.hna1.prod-us10.hanacloud.ondemand.com:443?encrypt=true&validateCertificate=true&currentschema=CAPDEMO_1',\n  schema: 'CAPDEMO_1',\n  certificate: '...',\n  hdi_user: 'CAPDEMO_1_DFD2XR09795PB7HBCPARK6Z5J_DT',\n  hdi_password: '...',\n  user: 'CAPDEMO_1_DFD2XR09795PB7HBCPARK6Z5J_RT',\n  password: '...'\n}","type":"log"} (STDOUT, APP/PROC/WEB)#
+#2026 07 08 11:24:58.771#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-2269#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:54.409762] {"level":"info","logger":"cds","timestamp":"2026-07-08T11:24:54.409Z","layer":"cds","component_type":"application","container_id":"10.32.1.6","component_id":"21701de8-692b-4de8-9cec-8f86512ce028","component_name":"CAPDemo-srv","component_instance":0,"source_instance":0,"organization_name":"aaeece37trial","organization_id":"6c2bf840-3390-4b9c-b6a0-8381af146155","space_name":"dev","space_id":"8b1e9ccc-454c-450a-a818-d7c4e747b4f8","msg":"using auth strategy { kind: 'jwt' }","type":"log"} (STDOUT, APP/PROC/WEB)#
+#2026 07 08 11:24:58.771#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-2269#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:54.411344] node:internal/modules/cjs/loader:1476 (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:24:58.771#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-2269#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:54.411364] const err = new Error(message); (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:24:58.771#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-2269#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:54.411368] ^ (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:24:58.771#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-2269#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:54.411375] Error: Cannot find '@sap/xssec'. Make sure to install it with 'npm i @sap/xssec' (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:24:58.771#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-2269#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:54.411378] Cannot find module '@sap/xssec' (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:24:58.771#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-2269#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:54.411381] Require stack: (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:24:58.771#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-2269#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:54.411383] - /home/vcap/app/node_modules/@sap/cds/lib/srv/middlewares/auth/xssec.js (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:24:58.771#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-2269#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:54.411410] - /home/vcap/app/node_modules/@sap/cds/lib/srv/middlewares/auth/jwt-auth.js (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:24:58.771#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-2269#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:54.411413] - /home/vcap/app/node_modules/@sap/cds/lib/srv/middlewares/auth/index.js (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:24:58.771#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-2269#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:54.411416] - /home/vcap/app/node_modules/@sap/cds/lib/srv/middlewares/index.js (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:24:58.771#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-2269#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:54.411419] - /home/vcap/app/node_modules/@sap/cds/lib/index.js (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:24:58.771#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-2269#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:54.411422] - /home/vcap/app/node_modules/@sap/cds/bin/serve.js (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:24:58.771#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-2269#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:54.411424] at Module._resolveFilename (node:internal/modules/cjs/loader:1476:15) (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:24:58.771#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-2269#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:54.411427] at wrapResolveFilename (node:internal/modules/cjs/loader:1049:27) (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:24:58.771#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-2269#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:54.411430] at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1073:10) (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:24:58.771#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-2269#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:54.411433] at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1094:12) (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:24:58.771#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-2269#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:54.411436] at Module._load (node:internal/modules/cjs/loader:1262:25) (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:24:58.771#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-2269#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:54.411438] at wrapModuleLoad (node:internal/modules/cjs/loader:255:19) (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:24:58.771#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-2269#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:54.411440] at Module.require (node:internal/modules/cjs/loader:1576:12) (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:24:58.771#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-2269#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:54.411442] at require (node:internal/modules/helpers:153:16) (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:24:58.771#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-2269#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:54.411445] at Object.<anonymous> (/home/vcap/app/node_modules/@sap/cds/lib/srv/middlewares/auth/xssec.js:2:17) (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:24:58.771#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-2269#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:54.411450] at Module._compile (node:internal/modules/cjs/loader:1830:14) { (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:24:58.771#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-2269#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:54.411452] code: 'MODULE_NOT_FOUND', (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:24:58.771#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-2269#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:54.411455] requireStack: [ (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:24:58.771#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-2269#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:54.411458] '/home/vcap/app/node_modules/@sap/cds/lib/srv/middlewares/auth/xssec.js', (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:24:58.771#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-2269#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:54.411460] '/home/vcap/app/node_modules/@sap/cds/lib/srv/middlewares/auth/jwt-auth.js', (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:24:58.771#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-2269#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:54.411462] '/home/vcap/app/node_modules/@sap/cds/lib/srv/middlewares/auth/index.js', (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:24:58.771#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-2269#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:54.411474] '/home/vcap/app/node_modules/@sap/cds/lib/srv/middlewares/index.js', (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:24:58.771#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-2269#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:54.411477] '/home/vcap/app/node_modules/@sap/cds/lib/index.js', (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:24:58.771#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-2269#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:54.411480] '/home/vcap/app/node_modules/@sap/cds/bin/serve.js' (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:24:58.771#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-2269#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:54.411482] ] (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:24:58.771#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-2269#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:54.411485] } (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:24:58.771#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-2269#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:54.411487] Node.js v24.15.0 (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:24:58.771#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-2269#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:54.429300] npm notice (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:24:58.771#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-2269#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:54.429330] npm notice New minor version of npm available! 11.12.1 -> 11.18.0 (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:24:58.771#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-2269#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:54.429334] npm notice Changelog: https://github.com/npm/cli/releases/tag/v11.18.0 (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:24:58.771#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-2269#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:54.429338] npm notice To update run: npm install -g npm@11.18.0 (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:24:58.771#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-2269#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:54.429342] npm notice (STDERR, APP/PROC/WEB)#
+#2026 07 08 11:24:58.771#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-2269#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:24:54.505984] Exit status 1 (STDOUT, APP/PROC/WEB)#
+#2026 07 08 11:25:08.743#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-2275#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:25:01.191322] Cell 684caff8-89cd-492b-be01-b3d0835f1763 stopping instance d1a0cecc-3a24-4410-6cf3-77a7 (STDOUT, CELL)#
+#2026 07 08 11:25:08.743#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-2275#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:25:01.191355] Cell 684caff8-89cd-492b-be01-b3d0835f1763 destroying container for instance d1a0cecc-3a24-4410-6cf3-77a7 (STDOUT, CELL)#
+#2026 07 08 11:25:08.743#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-2275#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:25:01.210583] Process has crashed with type: "web" (STDOUT, API)#
+#2026 07 08 11:25:08.743#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-2275#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:25:01.224908] App instance exited with guid 21701de8-692b-4de8-9cec-8f86512ce028 payload: {"instance"=>"d1a0cecc-3a24-4410-6cf3-77a7", "index"=>0, "cell_id"=>"684caff8-89cd-492b-be01-b3d0835f1763", "reason"=>"CRASHED", "exit_description"=>"APP/PROC/WEB: Exited with status 1", "crash_count"=>3, "crash_timestamp"=>1783509901187318285, "version"=>"da1c0cdf-25f4-4fef-82fb-532dce5d9153"} (STDOUT, API)#
+#2026 07 08 11:25:08.743#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-2275#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:25:01.487775] Exit status 137 (STDOUT, PROXY)#
+#2026 07 08 11:25:08.743#Z#DEBUG#5eb888a4-7abf-11f1-8ff9-eeee0a9bacc6.CAPDemo-srv#flowable-async-job-executor-thread-2275#
+[PollStartAppStatusExecution] 21701de8-692b-4de8-9cec-8f86512ce028 [2026-07-08T11:25:03.942461] Cell 684caff8-89cd-492b-be01-b3d0835f1763 successfully destroyed container for instance d1a0cecc-3a24-4410-6cf3-77a7 (STDOUT, CELL)#

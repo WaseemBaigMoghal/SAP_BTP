@@ -1,0 +1,11 @@
+ID,title,stock,status
+1,The Great Gatsby,50,Available
+2,To Kill a Mockingbird,35,Available
+3,1984,0,Out of Stock
+4,The Alchemist,20,Available
+5,Rich Dad Poor Dad,15,Available
+6,Atomic Habits,0,Out of Stock
+7,Clean Code,10,Available
+8,The Pragmatic Programmer,5,Limited Stock
+9,Introduction to Algorithms,12,Available
+10,Design Patterns,2,Limited Stock
