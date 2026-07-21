@@ -1,0 +1,4 @@
+ID,ProductName,Quantity,Price,Order_ID
+1,Laptop,1,2500.00,1001
+2,Mouse,2,400.00,1002
+3,Keyboard,1,1200.00,1003
