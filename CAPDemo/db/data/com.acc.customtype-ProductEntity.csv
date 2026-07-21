@@ -1,0 +1,6 @@
+productID;productName;supplierCompanyName;supplierAddress_city;supplierAddress_street;supplierAddress_streetNumber;responsibleEmployeeName;responsibleEmployeeAddress_city;responsibleEmployeeAddress_street;responsibleEmployeeAddress_streetNumber;deliveryCustomerName;deliveryCustomerAddress_city;deliveryCustomerAddress_street;deliveryCustomerAddress_streetNumber
+P001;Paracetamol 500mg;ABC Pharma;Hyderabad;MG Road;101;John Smith;Hyderabad;Ameerpet;201;Apollo Pharmacy;Bengaluru;Brigade Road;301
+P002;Vitamin C Tablets;HealthCare Ltd;Chennai;Anna Salai;102;Rahul Kumar;Chennai;T Nagar;202;MedPlus;Hyderabad;Banjara Hills;302
+P003;Insulin Injection;LifeMed Pharma;Mumbai;Link Road;103;Priya Sharma;Mumbai;Andheri;203;Wellness Pharmacy;Pune;FC Road;303
+P004;Blood Pressure Monitor;MediEquip Pvt Ltd;Delhi;Nehru Place;104;Amit Verma;Delhi;Karol Bagh;204;Care Hospital;Visakhapatnam;RK Beach Road;304
+P005;Digital Thermometer;SafeHealth Supplies;Kolkata;Park Street;105;Sneha Reddy;Kolkata;Salt Lake;205;Sunrise Clinic;Vijayawada;MG Road;305

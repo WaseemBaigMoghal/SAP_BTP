@@ -1,0 +1,11 @@
+ProductId;ProductName;Price;Review;StockQty
+101;Laptop;65000.00;5;25
+102;Wireless Mouse;799.50;4;150
+103;Mechanical Keyboard;3499.99;5;80
+104;USB-C Charger;1299.00;4;120
+105;Bluetooth Speaker;2499.50;5;60
+106;27 Inch Monitor;15999.00;4;40
+107;External SSD 1TB;7499.99;5;35
+108;Webcam HD;2199.00;4;70
+109;Gaming Headset;4599.00;5;50
+110;Smartphone;28999.99;5;90

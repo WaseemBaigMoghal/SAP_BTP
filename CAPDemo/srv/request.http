@@ -1,0 +1,26 @@
+###Get Metadata
+GET http://localhost:41499/odata/v4/catalog/$metadata
+
+###Get Books
+GET http://localhost:41499/odata/v4/catalog/Books
+
+###Create book
+POST http://localhost:41499/odata/v4/catalog/Books
+Content-Type: application/json
+
+{
+  "ID": 6,
+  "title": "Waseem Baig",
+  "author": "MWB"
+}
+
+###Update books
+PATCH http://localhost:41499/odata/v4/catalog/Books(6)
+Content-Type: application/json  
+
+{
+  "title": "Waseem"
+}
+
+###Delete book
+DELETE http://localhost:41499/odata/v4/catalog/Books(6)

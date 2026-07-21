@@ -1,0 +1,11 @@
+ID,Customer,Product,Quantity,Price,OrderDate,Status
+1,John Doe,Laptop,2,65000.00,2026-07-01,Delivered
+2,Alice Smith,Mouse,5,750.50,2026-07-02,Pending
+3,Bob Johnson,Keyboard,3,1800.00,2026-07-03,Shipped
+4,Emma Wilson,Monitor,1,12500.00,2026-07-04,Delivered
+5,David Brown,Printer,2,9800.00,2026-07-05,Cancelled
+6,Sophia Miller,USB Drive,10,650.00,2026-07-06,Pending
+7,James Anderson,Desk Chair,1,7200.00,2026-07-07,Delivered
+8,Olivia Thomas,Headphones,4,2200.00,2026-07-08,Shipped
+9,William Taylor,Webcam,2,3500.00,2026-07-09,Pending
+10,Charlotte Moore,Tablet,1,28500.00,2026-07-10,Delivered
